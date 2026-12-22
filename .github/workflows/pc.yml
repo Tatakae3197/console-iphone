@@ -1,0 +1,37 @@
+name: Compilar o app do PC
+on:
+  push:
+    paths: ['pc/**', '.github/workflows/pc.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pc:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar
+        run: dotnet build pc/ConsolePC.csproj -c Release -o saida
+      - name: Preparar de verdade neste Windows
+        id: teste
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          $p = Start-Process saida\ConsolePC.exe -ArgumentList '--teste','fotos' -PassThru
+          if (-not $p.WaitForExit(900000)) { $p.Kill(); 'TRAVOU' | Add-Content fotos\resultado.txt }
+          Get-Content fotos\resultado.txt
+          "saida=$($p.ExitCode)"
+          (Get-FileHash saida\ConsolePC.exe -Algorithm SHA256).Hash | Set-Content fotos\sha256.txt
+          Copy-Item saida\ConsolePC.exe fotos\
+          if ($p.ExitCode -ne 0) { exit 1 }
+      - name: Guardar o programa e as fotos no ramo pc-telas
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/f" && cp -r fotos/. "$RUNNER_TEMP/f/"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan pc-telas && git rm -rfq --cached . && git clean -fdxq
+          cp -r "$RUNNER_TEMP/f/." . && git add -f . && git commit -qm "Teste do app do PC [skip ci]" && git push -f origin pc-telas
+      - if: steps.teste.outcome == 'failure'
+        run: exit 1

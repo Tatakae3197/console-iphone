@@ -6,7 +6,7 @@ name: Compilar
 
 on:
   push:
-    paths-ignore: ['**.md']
+    paths-ignore: ['**.md', 'pc/**', '.github/workflows/pc.yml']
   workflow_dispatch:
 
 concurrency:
