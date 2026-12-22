@@ -50,7 +50,7 @@ namespace ConsolePC
         static readonly string ArquivoAcesso = Path.Combine(Pasta, "acesso.bin");
 
         /// <summary>Os ajustes de qualidade máxima, para a RX 9070 XT e o iPhone 18 Pro Max.</summary>
-        static Dictionary<string, object> Ajustes(bool amd)
+        internal static Dictionary<string, object> Ajustes(bool amd)
         {
             var a = new Dictionary<string, object>
             {
@@ -58,7 +58,6 @@ namespace ConsolePC
                 ["virtual_display_layout"] = "exclusive",     // só ela ligada durante o jogo
                 ["rtx_hdr_peak_brightness"] = "1600",         // pico de HDR informado pela tela virtual
                 ["dd_hdr_option"] = "auto",
-                ["dd_always_restore_from_golden"] = "enabled",// volta o monitor ao estado salvo aqui
                 ["av1_mode"] = "0",                           // AV1 e HEVC de 10 bits conforme a placa
                 ["hevc_mode"] = "0",
                 ["max_bitrate"] = "0",                        // aceita os 150 Mbps que o iPhone pede
@@ -152,6 +151,8 @@ namespace ConsolePC
                     throw new Aviso("A instalação do Vibepollo falhou, código " + codigo + ". Reinicie o PC e tente de novo.");
                 reiniciar = codigo == 3010;
             }
+            else if (VersaoInstalada() != Versao)
+                throw new Aviso("Já existe outra versão do Apollo ou do Vibepollo neste PC. Desinstale em Configurações, Aplicativos, e clique de novo.");
             passo("Ligando o Vibepollo");
             Ligar(Servico);
             await EsperarApi();
@@ -271,7 +272,7 @@ namespace ConsolePC
 
         public Task Remover()
         {
-            var exe = Directory.GetFiles(PastaInstalada(), "uninstall.exe", SearchOption.AllDirectories).FirstOrDefault();
+            var exe = Desinstalador();
             if (exe == null) throw new Aviso("Remova o Vibepollo em Configurações, Aplicativos.");
             Process.Start(new ProcessStartInfo(exe) { UseShellExecute = true });
             return Task.CompletedTask;
@@ -294,6 +295,15 @@ namespace ConsolePC
                 return pasta != null && File.Exists(Path.Combine(pasta, "sunshine.exe")) ? pasta : null;
             }
         }
+
+        internal static string VersaoInstalada()
+        {
+            var v = FileVersionInfo.GetVersionInfo(Path.Combine(PastaInstalada(), "sunshine.exe"));
+            return v.FileMajorPart + "." + v.FileMinorPart + "." + v.FileBuildPart;
+        }
+
+        internal static string Desinstalador() =>
+            Directory.GetFiles(PastaInstalada(), "uninstall.exe", SearchOption.AllDirectories).FirstOrDefault();
 
         static bool TemSteam()
         {

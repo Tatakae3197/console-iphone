@@ -11,6 +11,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - run: cp pc/ConsolePC.csproj "$RUNNER_TEMP/csproj"
+        shell: bash
       - name: Compilar
         run: dotnet build pc/ConsolePC.csproj -c Release -o saida
       - name: Preparar de verdade neste Windows
@@ -35,3 +37,14 @@ jobs:
           cp -r "$RUNNER_TEMP/f/." . && git add -f . && git commit -qm "Teste do app do PC [skip ci]" && git push -f origin pc-telas
       - if: steps.teste.outcome == 'failure'
         run: exit 1
+      - name: Publicar para baixar
+        if: github.ref == 'refs/heads/main'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          v="pc-v$(sed -n 's:.*<Version>\(.*\)</Version>.*:\1:p' "$RUNNER_TEMP/csproj")"
+          gh release view "$v" >/dev/null 2>&1 && exit 0
+          gh release create "$v" "$RUNNER_TEMP/f/ConsolePC.exe" --target "$GITHUB_SHA" --title "Console para PC ${v#pc-v}" \
+            --notes "Baixe o ConsolePC.exe, abra e clique em Deixar no máximo. SHA-256: $(cat "$RUNNER_TEMP/f/sha256.txt")"

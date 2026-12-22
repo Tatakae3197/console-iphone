@@ -33,11 +33,16 @@ namespace ConsolePC
             {
                 janela.Mostrar(new Situacao { Steam = true }); Foto(janela, Path.Combine(pasta, "1-antes.png"));
                 var host = new Host();
-                try { await host.Preparar(Anotar); } catch (Aviso a) { Anotar("AVISO: " + a.Message); }
+                try { await host.Preparar(t => { if (!t.EndsWith("%")) Anotar(t); }); } catch (Aviso a) { Anotar("AVISO: " + a.Message); }
                 var s = await host.Consultar();
                 Anotar($"instalado={s.Instalado} responde={s.Responde} versao={s.Versao} ajustado={s.Ajustado} bigpicture={s.BigPicture} telavirtual={s.TelaVirtual} aparelhos={s.Aparelhos.Count}");
                 var cfg = await host.Pedir("GET", "/api/config");
                 Anotar("config: " + string.Join(", ", cfg.Where(p => p.Key.StartsWith("amd_") || p.Key.StartsWith("virtual_") || p.Key.Contains("peak") || p.Key == "locale").Select(p => p.Key + "=" + p.Value)));
+                Anotar("versao do arquivo=" + Host.VersaoInstalada() + " desinstalador=" + (Host.Desinstalador() != null));
+                // Este Windows não tem placa AMD: confere ao menos que os ajustes dela são aceitos e gravados.
+                await host.Pedir("PATCH", "/api/config", Host.Ajustes(true));
+                cfg = await host.Pedir("GET", "/api/config");
+                Anotar("amd: " + string.Join(", ", cfg.Where(p => p.Key.StartsWith("amd_")).Select(p => p.Key + "=" + p.Value)));
                 try { await host.Parear("1234"); Anotar("ERRO: pareou sem iPhone"); codigo = 1; } catch (Aviso a) { Anotar("parear sem iPhone: " + a.Message); }
                 await host.Preparar(Anotar); Anotar("segunda vez sem reinstalar: ok");
                 if (!s.Responde || !s.Ajustado || !s.BigPicture) codigo = 1;
