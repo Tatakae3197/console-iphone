@@ -1,0 +1,16 @@
+23:00:36 Baixando o Vibepollo 2.18.9
+23:00:37 Instalando. A tela pode piscar
+23:01:35 Ligando o Vibepollo
+23:01:38 Criando o acesso
+23:01:38 Aplicando a qualidade máxima
+23:01:38 Guardando a configuração do seu monitor
+23:01:39 instalado=True responde=True versao=2.18.9 ajustado=True bigpicture=True telavirtual=True aparelhos=0
+23:01:39 config: locale=pt_BR, rtx_hdr_peak_brightness=1600, virtual_display_layout=exclusive, virtual_display_mode=per_client
+23:01:39 versao do arquivo=2.18.9 desinstalador=True
+23:01:39 amd: amd_preanalysis=disabled, amd_quality=quality, amd_rc=vbr_latency, amd_usage=ultralowlatency, amd_vbaq=enabled
+23:01:39 parear sem iPhone: Nenhum iPhone está esperando esse código. Abra o Console no iPhone, escolha este PC e digite o código que aparecer.
+23:01:39 Ligando o Vibepollo
+23:01:39 Criando o acesso
+23:01:39 Aplicando a qualidade máxima
+23:01:39 Guardando a configuração do seu monitor
+23:01:39 segunda vez sem reinstalar: ok
