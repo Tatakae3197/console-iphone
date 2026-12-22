@@ -151,7 +151,7 @@ namespace ConsolePC
                     throw new Aviso("A instalação do Vibepollo falhou, código " + codigo + ". Reinicie o PC e tente de novo.");
                 reiniciar = codigo == 3010;
             }
-            else if (VersaoInstalada() != Versao)
+            else if (!VersaoInstalada().Contains(Versao))
                 throw new Aviso("Já existe outra versão do Apollo ou do Vibepollo neste PC. Desinstale em Configurações, Aplicativos, e clique de novo.");
             passo("Ligando o Vibepollo");
             Ligar(Servico);
@@ -298,8 +298,8 @@ namespace ConsolePC
 
         internal static string VersaoInstalada()
         {
-            var v = FileVersionInfo.GetVersionInfo(Path.Combine(PastaInstalada(), "sunshine.exe"));
-            return v.FileMajorPart + "." + v.FileMinorPart + "." + v.FileBuildPart;
+            // O texto traz a versão exata; os números do arquivo não.
+            return FileVersionInfo.GetVersionInfo(Path.Combine(PastaInstalada(), "sunshine.exe")).ProductVersion ?? "";
         }
 
         internal static string Desinstalador() =>
