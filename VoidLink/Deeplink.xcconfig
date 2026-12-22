@@ -1,0 +1,8 @@
+// Keep the registered URL scheme tied to the effective bundle identifier.
+MOONBEAM_SCHEME_com_half_built_moonbeam = moonbeam
+MOONBEAM_SCHEME_com_half_built_moonbeam_dev = moonbeamdev
+MOONBEAM_SCHEME_com_half_built_moonbeam_tv = moonbeam
+MOONBEAM_DEEPLINK_SCHEME = $(MOONBEAM_SCHEME_$(PRODUCT_BUNDLE_IDENTIFIER:identifier):default=moonbeam)
+
+// The tvOS app and its Top Shelf extension use the same project-level host ID.
+TOP_SHELF_APP_GROUP = group.$(MOONBEAM_TV_BUNDLE_ID)

@@ -1,0 +1,11 @@
+{
+  "fill" : { "automatic-gradient" : "extended-srgb:0.10000,0.24000,0.62000,1.00000" },
+  "groups" : [
+    {
+      "layers" : [ { "image-name" : "controle.svg", "name" : "controle" } ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.5 },
+      "translucency" : { "enabled" : false, "value" : 0.4 }
+    }
+  ],
+  "supported-platforms" : { "squares" : [ "iOS" ] }
+}

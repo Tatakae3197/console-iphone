@@ -1,0 +1,18 @@
+**/xcuserdata/
+**/Moonlight.xcscmblueprint
+**/xcschemes/*.xcscheme
+.DS_Store
+Build
+build/
+build-*/
+DerivedData
+*.xcresult
+.swiftpm/
+SourcePackages/
+.build-cache/
+build-home/
+*.xccheckout
+Config/Local.xcconfig
+
+# SwiftPM build output of the test packages
+Tests/*/.build/

@@ -1,0 +1,124 @@
+name: Compilar
+
+# Compila o app do iPhone sem assinatura. O SideStore assina na hora de instalar.
+# Em main, publica o Console.ipa em Releases quando a versão do arquivo VERSAO
+# ainda não existe. O repositório é público, então o Mac do GitHub é de graça.
+
+on:
+  push:
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+
+concurrency:
+  group: compilar-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  compilar:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Escolher o Xcode mais novo
+        run: |
+          ls -d /Applications/Xcode*.app
+          latest=$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1)
+          sudo xcode-select -s "$latest/Contents/Developer"
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Ferramentas do Metal
+        run: xcrun metal --version >/dev/null 2>&1 || xcodebuild -downloadComponent MetalToolchain
+
+      - name: Compilar
+        run: |
+          set -o pipefail
+          xcodebuild -project VoidLink.xcodeproj -scheme VoidLink -configuration Release \
+            -destination generic/platform=iOS \
+            -archivePath "$RUNNER_TEMP/Console.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            MARKETING_VERSION="$(cat VERSAO)" \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            COMPILER_INDEX_STORE_ENABLE=NO \
+            archive > "$RUNNER_TEMP/log.txt" 2>&1 || {
+              grep -E "error:|fatal|BUILD FAILED|ARCHIVE FAILED" "$RUNNER_TEMP/log.txt" | sort -u | head -60
+              tail -30 "$RUNNER_TEMP/log.txt"; exit 1; }
+
+      - name: Montar o arquivo
+        run: |
+          mkdir -p saida/Payload
+          cp -R "$RUNNER_TEMP/Console.xcarchive/Products/Applications/VoidLink.app" saida/Payload/
+          cp LICENSE.txt saida/Payload/VoidLink.app/
+          app=saida/Payload/VoidLink.app
+          for k in CFBundleIdentifier CFBundleDisplayName CFBundleShortVersionString CFBundleVersion MinimumOSVersion UIDeviceFamily; do
+            echo "$k: $(plutil -extract $k json -o - $app/Info.plist 2>/dev/null || plutil -extract $k raw $app/Info.plist)"
+          done
+          lipo -archs $app/VoidLink
+          ls $app/Frameworks || true
+          (cd saida && zip -qry Console.ipa Payload)
+          ls -lh saida/Console.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Console
+          path: saida/Console.ipa
+
+  abrir-no-simulador:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Compilar e abrir num iPhone simulado
+        run: |
+          latest=$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -1)
+          sudo xcode-select -s "$latest/Contents/Developer"
+          xcrun metal --version >/dev/null 2>&1 || xcodebuild -downloadComponent MetalToolchain
+          xcodebuild -project VoidLink.xcodeproj -scheme VoidLink -configuration Debug -sdk iphonesimulator \
+            -derivedDataPath "$RUNNER_TEMP/dd" ARCHS=arm64 ONLY_ACTIVE_ARCH=YES COMPILER_INDEX_STORE_ENABLE=NO \
+            CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/log.txt" 2>&1 || {
+              grep -E "error:|BUILD FAILED" "$RUNNER_TEMP/log.txt" | sort -u | head -60; exit 1; }
+          xcrun simctl list devices available | grep iPhone
+          id=$(xcrun simctl list devices available | grep -E 'iPhone .*Pro Max' | tail -1 | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
+          xcrun simctl install "$id" "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/VoidLink.app"
+          mkdir telas
+          xcrun simctl launch "$id" io.github.tatakae3197.console
+          sleep 8;  xcrun simctl io "$id" screenshot telas/1-busca.png
+          sleep 14; xcrun simctl io "$id" screenshot telas/2-busca-lenta.png
+          xcrun simctl spawn "$id" launchctl list | grep io.github.tatakae3197.console
+          ls ~/Library/Logs/DiagnosticReports 2>/dev/null | grep -i voidlink && exit 1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: telas
+          path: telas
+
+  publicar:
+    needs: [compilar, abrir-no-simulador]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: Console
+      - name: Publicar se a versão for nova
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="v$(cat VERSAO)"
+          if gh release view "$v" >/dev/null 2>&1; then echo "$v já existe"; exit 0; fi
+          gh release create "$v" Console.ipa --target "$GITHUB_SHA" --title "Console $v" \
+            --notes "Instale pelo SideStore. Passo a passo em docs/instalar-no-iphone.md."

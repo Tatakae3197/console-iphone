@@ -1,0 +1,5596 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "\nHost processing latency min/max/avg: %.1f/%.1f/%.1f ms" : {
+      "extractionState" : "manual"
+    },
+    "    %d%% screen width" : {
+      "extractionState" : "manual"
+    },
+    "  %d%% opacity  " : {
+      "extractionState" : "manual"
+    },
+    "  Cmd: %@    Sprint: %@    Walk: %@    Parent: %@" : {
+      "extractionState" : "manual"
+    },
+    "  disconnect  " : {
+      "extractionState" : "manual"
+    },
+    "  keep %d min  " : {
+      "extractionState" : "manual"
+    },
+    "  keep alive  " : {
+      "extractionState" : "manual"
+    },
+    "  Launch" : {
+      "extractionState" : "manual"
+    },
+    "  Pair with PIN" : {
+      "extractionState" : "manual"
+    },
+    "  Profile: %@    Alias: %@    Cmd: %@    Parent: %@" : {
+      "extractionState" : "manual"
+    },
+    "  Profile: %@    Widget: %@" : {
+      "extractionState" : "manual"
+    },
+    "  Wake-on-LAN" : {
+      "extractionState" : "manual"
+    },
+    " Add Host" : {
+      "extractionState" : "manual"
+    },
+    " both set " : {
+      "extractionState" : "manual"
+    },
+    " duplicated ! " : {
+      "extractionState" : "manual"
+    },
+    " Slide threshold: %0.2f  " : {
+      "extractionState" : "manual"
+    },
+    "!ML_TEST_RESULT_INCONCLUSIVE" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n\nYour device's session connection is being blocked. Streaming may not work while connected to this network."
+          }
+        }
+      }
+    },
+    "[ Bring up soft keyboard ]" : {
+      "extractionState" : "manual"
+    },
+    "[ Disconnect & quit app ]" : {
+      "extractionState" : "manual"
+    },
+    "[ Edit on-screen widget layout ]" : {
+      "extractionState" : "manual"
+    },
+    "[ Enter picture-in-picture mode ]" : {
+      "extractionState" : "manual"
+    },
+    "[ Switch game profile ]" : {
+      "extractionState" : "manual"
+    },
+    "[ Toggle stats overlay ]" : {
+      "extractionState" : "manual"
+    },
+    "[%@] has been restored" : {
+      "extractionState" : "manual"
+    },
+    "%.0f%% velocity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%.0f%% velocity"
+          }
+        }
+      }
+    },
+    "%@ is currently running" : {
+      "extractionState" : "manual"
+    },
+    "%3u ms (var: %3u ms)" : {
+      "extractionState" : "manual"
+    },
+    "%d finger tap" : {
+      "extractionState" : "manual"
+    },
+    "×2 Interpolation" : {
+      "extractionState" : "manual"
+    },
+    "=absoluteTouchDrag" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Absolute touch drag"
+          }
+        }
+      }
+    },
+    "=ads" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ADS"
+          }
+        }
+      }
+    },
+    "=apps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Context Menu"
+          }
+        }
+      }
+    },
+    "=arrows" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrows"
+          }
+        }
+      }
+    },
+    "=brush" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brush"
+          }
+        }
+      }
+    },
+    "=brushShortcut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brush shortcut"
+          }
+        }
+      }
+    },
+    "=bumperRadial" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radial"
+          }
+        }
+      }
+    },
+    "=buttonModeDemo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo of 5 Button Combo and Slidable Buttons"
+          }
+        }
+      }
+    },
+    "=canvasDrag" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canvas (Space)"
+          }
+        }
+      }
+    },
+    "=closeTab" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close Tab"
+          }
+        }
+      }
+    },
+    "=closeWindow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close Window"
+          }
+        }
+      }
+    },
+    "=copy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        }
+      }
+    },
+    "=crouch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crouch"
+          }
+        }
+      }
+    },
+    "=cut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cut"
+          }
+        }
+      }
+    },
+    "=dagger" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dagger"
+          }
+        }
+      }
+    },
+    "=del" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "=deselect" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deselect"
+          }
+        }
+      }
+    },
+    "=desktop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desktop"
+          }
+        }
+      }
+    },
+    "=disableSinglePointTouch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disable single point touch"
+          }
+        }
+      }
+    },
+    "=DisableSingleTouch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🚫 SingleTouch"
+          }
+        }
+      }
+    },
+    "=disableTilt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🚫 Tilt"
+          }
+        }
+      }
+    },
+    "=DisableTouch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🚫 Touch"
+          }
+        }
+      }
+    },
+    "=disconnect" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disconnect"
+          }
+        }
+      }
+    },
+    "=drawingToolkit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drawing Toolkit"
+          }
+        }
+      }
+    },
+    "=dummyPad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dummy pad"
+          }
+        }
+      }
+    },
+    "=edit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit"
+          }
+        }
+      }
+    },
+    "=EnableSingleTouch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🟢 SingleTouch"
+          }
+        }
+      }
+    },
+    "=enableTilt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🟢 Tilt"
+          }
+        }
+      }
+    },
+    "=EnableTouch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🟢 Touch"
+          }
+        }
+      }
+    },
+    "=enterPiP" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PiP"
+          }
+        }
+      }
+    },
+    "=eraser" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eraser"
+          }
+        }
+      }
+    },
+    "=eraserShortcut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eraser shortcut"
+          }
+        }
+      }
+    },
+    "=fileExplorer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File Explorer"
+          }
+        }
+      }
+    },
+    "=find" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Find"
+          }
+        }
+      }
+    },
+    "=flash" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flash"
+          }
+        }
+      }
+    },
+    "=Folder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard Folder"
+          }
+        }
+      }
+    },
+    "=functions" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Functions"
+          }
+        }
+      }
+    },
+    "=GamepadOverlayOff" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🟢 🎮 overlay"
+          }
+        }
+      }
+    },
+    "=GamepadOverlayOn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🚫 🎮 overlay"
+          }
+        }
+      }
+    },
+    "=gamepadOverlaySwitch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🎮 overlay switch"
+          }
+        }
+      }
+    },
+    "=groupLayers" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Group Layers"
+          }
+        }
+      }
+    },
+    "=gyro" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gyro"
+          }
+        }
+      }
+    },
+    "=gyroRsvpad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gyro+RightStick"
+          }
+        }
+      }
+    },
+    "=hdr" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR"
+          }
+        }
+      }
+    },
+    "=ime" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IME"
+          }
+        }
+      }
+    },
+    "=inspect" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inspect"
+          }
+        }
+      }
+    },
+    "=interact" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interact"
+          }
+        }
+      }
+    },
+    "=jump" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jump"
+          }
+        }
+      }
+    },
+    "=kbm" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KB/M"
+          }
+        }
+      }
+    },
+    "=kbmfps" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FPS Example (Keyboard & Mouse)"
+          }
+        }
+      }
+    },
+    "=kbmTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A developer-generated keyboard-mouse control demo. Please edit it as needed."
+          }
+        }
+      }
+    },
+    "=labeledFolder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Labeled Folder"
+          }
+        }
+      }
+    },
+    "=lang" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lang"
+          }
+        }
+      }
+    },
+    "=laser" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laser"
+          }
+        }
+      }
+    },
+    "=lasso" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lasso"
+          }
+        }
+      }
+    },
+    "=left" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Left"
+          }
+        }
+      }
+    },
+    "=legacyOSCTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A demo of legacy on-screen controls inherited from moonlight-zwm replaced by better on-screen widgets"
+          }
+        }
+      }
+    },
+    "=legacyWidgets" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legacy Widgets"
+          }
+        }
+      }
+    },
+    "=lock" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock Host"
+          }
+        }
+      }
+    },
+    "=magnifier" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Magnifier"
+          }
+        }
+      }
+    },
+    "=map" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Map"
+          }
+        }
+      }
+    },
+    "=maximize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximize"
+          }
+        }
+      }
+    },
+    "=mergeLayers" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merge Layers"
+          }
+        }
+      }
+    },
+    "=mic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mic"
+          }
+        }
+      }
+    },
+    "=minimize" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimize"
+          }
+        }
+      }
+    },
+    "=more" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "More"
+          }
+        }
+      }
+    },
+    "=mouseM" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MouseM"
+          }
+        }
+      }
+    },
+    "=mousepad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mouse"
+          }
+        }
+      }
+    },
+    "=mouseR" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MouseR"
+          }
+        }
+      }
+    },
+    "=mouseWheel" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wheel"
+          }
+        }
+      }
+    },
+    "=move" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move"
+          }
+        }
+      }
+    },
+    "=navigation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nav."
+          }
+        }
+      }
+    },
+    "=newFolder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Folder"
+          }
+        }
+      }
+    },
+    "=newTab" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Tab"
+          }
+        }
+      }
+    },
+    "=null" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Null"
+          }
+        }
+      }
+    },
+    "=numpad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numpad"
+          }
+        }
+      }
+    },
+    "=nvidiaRec" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NVIDIA Recording"
+          }
+        }
+      }
+    },
+    "=nvidiaShot" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NVIDIA Screenshot"
+          }
+        }
+      }
+    },
+    "=paintBucket" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paint Bucket"
+          }
+        }
+      }
+    },
+    "=paste" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste"
+          }
+        }
+      }
+    },
+    "=pen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pen"
+          }
+        }
+      }
+    },
+    "=pencilHover" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hover"
+          }
+        }
+      }
+    },
+    "=pgdn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PgDn"
+          }
+        }
+      }
+    },
+    "=pgup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PgUp"
+          }
+        }
+      }
+    },
+    "=pickProfile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Layouts"
+          }
+        }
+      }
+    },
+    "=pickup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pickup"
+          }
+        }
+      }
+    },
+    "=powerMenu" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power Menu"
+          }
+        }
+      }
+    },
+    "=pressureCurve" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Curve"
+          }
+        }
+      }
+    },
+    "=profiles" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profiles"
+          }
+        }
+      }
+    },
+    "=projectDisplay" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Project Display"
+          }
+        }
+      }
+    },
+    "=prone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prone"
+          }
+        }
+      }
+    },
+    "=quitApp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit app"
+          }
+        }
+      }
+    },
+    "=redo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redo"
+          }
+        }
+      }
+    },
+    "=reload" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reload"
+          }
+        }
+      }
+    },
+    "=right" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Right"
+          }
+        }
+      }
+    },
+    "=rsvpadTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set in-game right stick sensitivity to maximum, then adjust the RsvPad sensitivity."
+          }
+        }
+      }
+    },
+    "=run" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Run"
+          }
+        }
+      }
+    },
+    "=save" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        }
+      }
+    },
+    "=search" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search"
+          }
+        }
+      }
+    },
+    "=selectAll" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select All"
+          }
+        }
+      }
+    },
+    "=settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "=settingsShortcut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Host Settings"
+          }
+        }
+      }
+    },
+    "=shoot" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shoot"
+          }
+        }
+      }
+    },
+    "=shortcuts" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcuts"
+          }
+        }
+      }
+    },
+    "=skill1" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skill1"
+          }
+        }
+      }
+    },
+    "=skill2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skill2"
+          }
+        }
+      }
+    },
+    "=snapLeft" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snap Left"
+          }
+        }
+      }
+    },
+    "=snapRight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snap Right"
+          }
+        }
+      }
+    },
+    "=snip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snip"
+          }
+        }
+      }
+    },
+    "=softkeyboard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typing"
+          }
+        }
+      }
+    },
+    "=sprint" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprint"
+          }
+        }
+      }
+    },
+    "=squat" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Squat"
+          }
+        }
+      }
+    },
+    "=steamOverlay" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steam Overlay"
+          }
+        }
+      }
+    },
+    "=switchDesktop" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch to Desktop"
+          }
+        }
+      }
+    },
+    "=switchWindow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Window"
+          }
+        }
+      }
+    },
+    "=taskManager" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Task Manager"
+          }
+        }
+      }
+    },
+    "=taskView" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Task View"
+          }
+        }
+      }
+    },
+    "=toolbox" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toolbox"
+          }
+        }
+      }
+    },
+    "=toolboxDisconnectQuit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disconnect & Quit"
+          }
+        }
+      }
+    },
+    "=toolboxSoftKeyboard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soft Keyboard"
+          }
+        }
+      }
+    },
+    "=toolboxStatsOverlay" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stats Overlay"
+          }
+        }
+      }
+    },
+    "=toolboxSwitchProfile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Profile"
+          }
+        }
+      }
+    },
+    "=toolboxWidgetLayout" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit Layout"
+          }
+        }
+      }
+    },
+    "=type2Folder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type 2 Folder"
+          }
+        }
+      }
+    },
+    "=ult" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ult."
+          }
+        }
+      }
+    },
+    "=undo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo"
+          }
+        }
+      }
+    },
+    "=vGamepad1" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gamepad Layout 1"
+          }
+        }
+      }
+    },
+    "=vGamepad2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gamepad Layout 2"
+          }
+        }
+      }
+    },
+    "=vGamepad3" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zenless Zone Zero (Genshin Style)"
+          }
+        }
+      }
+    },
+    "=virtualGamepad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gamepad"
+          }
+        }
+      }
+    },
+    "=walk" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Walk"
+          }
+        }
+      }
+    },
+    "=widgetKeyboard" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyboard"
+          }
+        }
+      }
+    },
+    "=widgets" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Widgets"
+          }
+        }
+      }
+    },
+    "=widgetTool" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit layout"
+          }
+        }
+      }
+    },
+    "=xboxGameBar" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xbox Game Bar"
+          }
+        }
+      }
+    },
+    "=zoomIn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom In"
+          }
+        }
+      }
+    },
+    "=zoomOut" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom Out"
+          }
+        }
+      }
+    },
+    "🎮 overlay" : {
+      "extractionState" : "manual"
+    },
+    "🎮 overlay switch" : {
+      "extractionState" : "manual"
+    },
+    "0 - infinite" : {
+      "extractionState" : "manual"
+    },
+    "3 Finger Tap" : {
+      "extractionState" : "manual"
+    },
+    "4 Finger Tap" : {
+      "extractionState" : "manual"
+    },
+    "4K" : {
+      "extractionState" : "manual"
+    },
+    "5 Finger Tap" : {
+      "extractionState" : "manual"
+    },
+    "5.1-channel" : {
+      "extractionState" : "manual"
+    },
+    "7.1-channel" : {
+      "extractionState" : "manual"
+    },
+    "90° Display Rotation" : {
+      "extractionState" : "manual"
+    },
+    "360p" : {
+      "extractionState" : "manual"
+    },
+    "720p" : {
+      "extractionState" : "manual"
+    },
+    "1080p" : {
+      "extractionState" : "manual"
+    },
+    "A button with touchpad functionality will be created" : {
+      "extractionState" : "manual"
+    },
+    "A folder whose collected buttons show command labels." : {
+      "extractionState" : "manual"
+    },
+    "A touchpad with double-tap button triggering will be created" : {
+      "extractionState" : "manual"
+    },
+    "About" : {
+      "extractionState" : "manual"
+    },
+    "Absolute MousePad" : {
+      "extractionState" : "manual"
+    },
+    "Absolute touch drag" : {
+      "extractionState" : "manual"
+    },
+    "Action mode" : {
+      "extractionState" : "manual"
+    },
+    "Activate toolbox menu during streaming" : {
+      "extractionState" : "manual"
+    },
+    "Add" : {
+      "extractionState" : "manual"
+    },
+    "Add Host" : {
+      "extractionState" : "manual"
+    },
+    "Add Host Manually" : {
+      "extractionState" : "manual"
+    },
+    "Add to favorite" : {
+      "extractionState" : "manual"
+    },
+    "Add to Shortcuts" : {
+      "extractionState" : "manual"
+    },
+    "Add to Top Shelf" : {
+      "extractionState" : "manual"
+    },
+    "Added “%@” to Top Shelf" : {
+      "extractionState" : "manual"
+    },
+    "Added to Shortcuts List" : {
+      "extractionState" : "manual"
+    },
+    "addEntry" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Entry"
+          }
+        }
+      }
+    },
+    "Adjust the pressure curve by adding or dragging the purple squares." : {
+      "extractionState" : "manual"
+    },
+    "Align with System" : {
+      "extractionState" : "manual"
+    },
+    "All Profiles" : {
+      "extractionState" : "manual"
+    },
+    "All Settings" : {
+      "extractionState" : "manual"
+    },
+    "Allowed" : {
+      "extractionState" : "manual"
+    },
+    "Alpha" : {
+      "extractionState" : "manual"
+    },
+    "applications" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applications"
+          }
+        }
+      }
+    },
+    "Applications" : {
+      "extractionState" : "manual"
+    },
+    "Apply" : {
+      "extractionState" : "stale"
+    },
+    "Arrow direction pad" : {
+      "extractionState" : "manual"
+    },
+    "Async Frame Dequeue" : {
+      "extractionState" : "manual"
+    },
+    "asyncFrameDequeueStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Disabled: may improve visual smoothness\n- Enabled: may improve control input responsiveness"
+          }
+        }
+      }
+    },
+    "Audio" : {
+      "extractionState" : "manual"
+    },
+    "Audio Buffer Limit" : {
+      "extractionState" : "manual"
+    },
+    "Audio Configuration" : {
+      "extractionState" : "manual"
+    },
+    "audioConfigStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Stereo: Stereo mode driven by the system audio engine. Offers better audio quality and continues playback when the screen is off.\n\n- Stereo (SDL): Stereo mode driven by the SDL engine. This mode is essentially equivalent to Moonlight-iOS audio. Playback cannot be maintained after the screen is turned off.\n\n- 5.1 / 7.1 Channels: both are driven by the SDL engine. Playback cannot be maintained after the screen is turned off. Available for iOS 18+."
+          }
+        }
+      }
+    },
+    "Auto" : {
+      "extractionState" : "manual"
+    },
+    "Auto dock disabled" : {
+      "extractionState" : "manual"
+    },
+    "Auto dock: %d s" : {
+      "extractionState" : "manual"
+    },
+    "Auto tap disabled" : {
+      "extractionState" : "manual"
+    },
+    "Auto tap: %dms" : {
+      "extractionState" : "manual"
+    },
+    "Autotap timer   " : {
+      "extractionState" : "manual"
+    },
+    "autoTapTimerTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Min: 50ms. 0 - disable. ms(milliSec),s(sec),m(min). ⏎ save"
+          }
+        }
+      }
+    },
+    "AV1" : {
+      "extractionState" : "manual"
+    },
+    "awdlTipLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "Back" : {
+      "extractionState" : "manual"
+    },
+    "Background Session" : {
+      "extractionState" : "manual"
+    },
+    "Balanced" : {
+      "extractionState" : "manual"
+    },
+    "Ball: assumed touch point.   Cross: indicator location" : {
+      "extractionState" : "manual"
+    },
+    "Batch edit" : {
+      "extractionState" : "manual"
+    },
+    "Batch updated" : {
+      "extractionState" : "manual"
+    },
+    "betterPerformanceLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "Bitrate" : {
+      "extractionState" : "manual"
+    },
+    "Bitrate: %.1f Mbps" : {
+      "extractionState" : "manual"
+    },
+    "Bitrate: %.1f Mbps - Use High Bitrates with Caution!" : {
+      "extractionState" : "manual"
+    },
+    "bitrateStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only increase the bitrate if your network is capable, be particularly careful above 50 Mbps."
+          }
+        }
+      }
+    },
+    "Blend Physical Stick Input" : {
+      "extractionState" : "manual"
+    },
+    "Border alpha" : {
+      "extractionState" : "manual"
+    },
+    "Border opacity" : {
+      "extractionState" : "manual"
+    },
+    "Border opacity: %.2f" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Border opacity: %.2f  "
+          }
+        }
+      }
+    },
+    "Border width" : {
+      "extractionState" : "manual"
+    },
+    "Border width: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "Bring up softkeyboard" : {
+      "extractionState" : "manual"
+    },
+    "Brush shortcut" : {
+      "extractionState" : "manual"
+    },
+    "Brush Shortcut" : {
+      "extractionState" : "manual"
+    },
+    "Built-in" : {
+      "extractionState" : "manual"
+    },
+    "bulkEditTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please unfold the folder button before batch editing"
+          }
+        }
+      }
+    },
+    "Button label" : {
+      "extractionState" : "manual"
+    },
+    "Button mode" : {
+      "extractionState" : "manual"
+    },
+    "Button Visual Feedback" : {
+      "extractionState" : "manual"
+    },
+    "buttonModeLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "buttonModeTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap “Tutorial” to learn about button modes."
+          }
+        }
+      }
+    },
+    "Calibrating..." : {
+      "extractionState" : "manual"
+    },
+    "Cancel" : {
+      "extractionState" : "manual"
+    },
+    "Cannot select two touchpad controls at the same time" : {
+      "extractionState" : "manual"
+    },
+    "Captured" : {
+      "extractionState" : "manual"
+    },
+    "Centered" : {
+      "extractionState" : "manual"
+    },
+    "Centered (PlayStation)" : {
+      "extractionState" : "manual"
+    },
+    "Check the command and parameter." : {
+      "extractionState" : "manual"
+    },
+    "Choose a gyro control style" : {
+      "extractionState" : "manual"
+    },
+    "Circle" : {
+      "extractionState" : "manual"
+    },
+    "Citrix X1 Mouse" : {
+      "extractionState" : "manual"
+    },
+    "Clear" : {
+      "extractionState" : "manual"
+    },
+    "Collapse" : {
+      "extractionState" : "manual"
+    },
+    "Collect other widgets or subfolders. Button-combo available." : {
+      "extractionState" : "manual"
+    },
+    "Combination mode" : {
+      "extractionState" : "manual"
+    },
+    "Combine this with a brush keyboard shortcut for PC software" : {
+      "extractionState" : "manual"
+    },
+    "Combine this with a eraser keyboard shortcut for PC software" : {
+      "extractionState" : "manual"
+    },
+    "Command: " : {
+      "extractionState" : "manual"
+    },
+    "communityLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "Component size: %.2f   " : {
+      "extractionState" : "manual"
+    },
+    "Confirm" : {
+      "extractionState" : "manual"
+    },
+    "Connecting" : {
+      "extractionState" : "manual"
+    },
+    "Connecting..." : {
+      "extractionState" : "manual"
+    },
+    "Connection Error" : {
+      "extractionState" : "manual"
+    },
+    "Connection Failed" : {
+      "extractionState" : "manual"
+    },
+    "Connection Help" : {
+      "extractionState" : "manual"
+    },
+    "Connection Interrupted" : {
+      "extractionState" : "manual"
+    },
+    "Connection Terminated" : {
+      "extractionState" : "manual"
+    },
+    "ConnectionFailedFirewall" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n\nCheck your firewall and port forwarding rules for port(s):\n%s"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "extractionState" : "manual"
+    },
+    "Continue adding controls to this combination, or tap button in the pool to set macro." : {
+      "extractionState" : "manual"
+    },
+    "Controller" : {
+      "extractionState" : "manual"
+    },
+    "Controller Mouse" : {
+      "extractionState" : "manual"
+    },
+    "Controller Mouse Velocity" : {
+      "extractionState" : "manual"
+    },
+    "Controller Navigation" : {
+      "extractionState" : "manual"
+    },
+    "Controller Stick" : {
+      "extractionState" : "manual"
+    },
+    "controllerGyroSwitchButtonStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gyro toggle button: %@\nGyro hold-down button: %@\n\nThese buttons are able to switch DS4 gyro mapping on & off when enabled."
+          }
+        }
+      }
+    },
+    "controllerMouseExpoStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The larger this value is, the flatter the curve becomes near the zero point (center). When set to 1, it is completely linear."
+          }
+        }
+      }
+    },
+    "controllerNavigationStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local radial menu button: %@\nStreaming radial menu button: %@\nStick for moving mouse pointer: %@\nMouse left button: %@\nMouse right button: %@"
+          }
+        }
+      }
+    },
+    "controllerNavigationTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moonbeam now supports global controller navigation! Go to [Settings Menu] → [Controller] section → turn [Controller Navigation] off and on again to customize radial menu buttons and controller mouse mode. \nRadial menu button is by default:\n[RT], and long pressing [Start] during streaming.\n"
+          }
+        }
+      }
+    },
+    "Copy DeepLink" : {
+      "extractionState" : "manual"
+    },
+    "Could not update Top Shelf." : {
+      "extractionState" : "manual"
+    },
+    "Create" : {
+      "extractionState" : "manual"
+    },
+    "Create New" : {
+      "extractionState" : "manual"
+    },
+    "Create shortcut" : {
+      "extractionState" : "manual"
+    },
+    "Create widget" : {
+      "extractionState" : "manual"
+    },
+    "Ctrl Down for Pinch" : {
+      "extractionState" : "manual"
+    },
+    "Ctrl+Scroll" : {
+      "extractionState" : "manual"
+    },
+    "ctrlDownForPinchStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When disabled, pinch gesture equals vertical scrolling. Works for some games that use vertical scrolling for zooming."
+          }
+        }
+      }
+    },
+    "Current Profile" : {
+      "extractionState" : "manual"
+    },
+    "Cursor Inertia" : {
+      "extractionState" : "manual"
+    },
+    "Cursor Speed" : {
+      "extractionState" : "manual"
+    },
+    "Cursor Velocity" : {
+      "extractionState" : "manual"
+    },
+    "Cursor Velocity (View Zoom)" : {
+      "extractionState" : "manual"
+    },
+    "Curve Exponent" : {
+      "extractionState" : "manual"
+    },
+    "Custom" : {
+      "extractionState" : "manual"
+    },
+    "Custom Double Tap Keyboard Shortcut" : {
+      "extractionState" : "manual"
+    },
+    "Custom Resolution" : {
+      "extractionState" : "manual"
+    },
+    "Custom Resolution Selected" : {
+      "extractionState" : "manual"
+    },
+    "Custom resolutions are not officially supported by GeForce Experience, so it will not set your host display resolution. You will need to set it manually while in game.\n\nResolutions that are not supported by your client or host PC may cause streaming errors." : {
+      "extractionState" : "manual"
+    },
+    "Custom Squeeze Keyboard Shortcut" : {
+      "extractionState" : "manual"
+    },
+    "customOscTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n1. From %@ edge, slide %@ screen width to open toolbox menu.\n\n2. Enter “on-screen widget tool”."
+          }
+        }
+      }
+    },
+    "Dark" : {
+      "extractionState" : "manual"
+    },
+    "Deceleration" : {
+      "extractionState" : "manual"
+    },
+    "DecelerationRateX: %.3f  " : {
+      "extractionState" : "manual"
+    },
+    "DecelerationRateY: %.3f  " : {
+      "extractionState" : "manual"
+    },
+    "DeepLink app was not found." : {
+      "extractionState" : "manual"
+    },
+    "DeepLink copied to clipboard" : {
+      "extractionState" : "manual"
+    },
+    "DeepLink host did not come online." : {
+      "extractionState" : "manual"
+    },
+    "Default" : {
+      "extractionState" : "manual"
+    },
+    "Del" : {
+      "extractionState" : "manual"
+    },
+    "Delay Left Click" : {
+      "extractionState" : "manual"
+    },
+    "delayLeftClickStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimized for game “Old School RuneScape”."
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "extractionState" : "manual"
+    },
+    "Delete Buttons Here" : {
+      "extractionState" : "manual"
+    },
+    "descendants" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "descendants"
+          }
+        }
+      }
+    },
+    "Designate Soft Keyboard Height" : {
+      "extractionState" : "manual"
+    },
+    "Detailed" : {
+      "extractionState" : "manual"
+    },
+    "Detailed Tutorial" : {
+      "extractionState" : "manual"
+    },
+    "Detecting..." : {
+      "extractionState" : "manual"
+    },
+    "Direction pad cannot be combined with gyro button" : {
+      "extractionState" : "manual"
+    },
+    "Direction pad cannot be combined with their inner button" : {
+      "extractionState" : "manual"
+    },
+    "Disable hold-down button" : {
+      "extractionState" : "manual"
+    },
+    "Disable press-toggle button" : {
+      "extractionState" : "manual"
+    },
+    "Disable single finger touch for stream view" : {
+      "extractionState" : "manual"
+    },
+    "Disable single point touch" : {
+      "extractionState" : "manual"
+    },
+    "Disable Slide Gesture for Pencil" : {
+      "extractionState" : "manual"
+    },
+    "Disable tilt for apple pencil" : {
+      "extractionState" : "manual"
+    },
+    "Disable touch" : {
+      "extractionState" : "manual"
+    },
+    "Disabled" : {
+      "extractionState" : "manual"
+    },
+    "Disconnect" : {
+      "extractionState" : "manual"
+    },
+    "Disconnect and quit current app" : {
+      "extractionState" : "manual"
+    },
+    "Disconnect current connection" : {
+      "extractionState" : "manual"
+    },
+    "Displacement-based left stick pad" : {
+      "extractionState" : "manual"
+    },
+    "Displacement-based right stick pad" : {
+      "extractionState" : "manual"
+    },
+    "Divider Position" : {
+      "extractionState" : "manual"
+    },
+    "Docked opacity: %d%%" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docked opacity: %d%%   "
+          }
+        }
+      }
+    },
+    "Done" : {
+      "extractionState" : "manual"
+    },
+    "doublePressPinExecute" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Double Press Pin Execute"
+          }
+        }
+      }
+    },
+    "doublePressToAddFavorite" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Double Press to Favorite"
+          }
+        }
+      }
+    },
+    "doublePressToDelete" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Double Press to Delete"
+          }
+        }
+      }
+    },
+    "doubleTapShortcutStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brush shortcut: %@\nEraser shortcut: %@"
+          }
+        }
+      }
+    },
+    "Down Arrow" : {
+      "extractionState" : "manual"
+    },
+    "Dpad" : {
+      "extractionState" : "manual"
+    },
+    "DPadD" : {
+      "extractionState" : "manual"
+    },
+    "DPadL" : {
+      "extractionState" : "manual"
+    },
+    "DPadR" : {
+      "extractionState" : "manual"
+    },
+    "DPadU" : {
+      "extractionState" : "manual"
+    },
+    "Drag and drop buttons onto this trash can to remove them from the interface" : {
+      "extractionState" : "manual"
+    },
+    "Drawing Pauses Native Touch" : {
+      "extractionState" : "manual"
+    },
+    "Drawing Toolkit" : {
+      "extractionState" : "manual"
+    },
+    "Drawing Toolkit already purchased" : {
+      "extractionState" : "manual"
+    },
+    "Drift Correction" : {
+      "extractionState" : "manual"
+    },
+    "DS4 touchpad" : {
+      "extractionState" : "manual"
+    },
+    "DS4 touchpad button" : {
+      "extractionState" : "manual"
+    },
+    "DualSense Haptic EQ" : {
+      "comment" : "The title of the view that allows users to adjust the haptic feedback intensity of their DualSense controllers.",
+      "isCommentAutoGenerated" : true
+    },
+    "Duck Other Apps" : {
+      "extractionState" : "manual"
+    },
+    "dummyPadTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A dummy touchpad that does nothing"
+          }
+        }
+      }
+    },
+    "Duplicate" : {
+      "extractionState" : "manual"
+    },
+    "e.g. ctrl, lswheel, wasdpad..." : {
+      "extractionState" : "manual"
+    },
+    "Edge Trigger Sensitivity" : {
+      "extractionState" : "manual"
+    },
+    "edgeSlidingSensitivityStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Higher sensitivity make it easier to trigger settings menu & tool box gestures, but will widen the untouchable screen edge area."
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "extractionState" : "manual"
+    },
+    "Edit layout" : {
+      "extractionState" : "manual"
+    },
+    "Edit layout during streaming" : {
+      "extractionState" : "manual"
+    },
+    "Edit Selected Widget" : {
+      "extractionState" : "manual"
+    },
+    "Emulated Controller Type" : {
+      "extractionState" : "manual"
+    },
+    "emulatedControllerTypeStackDoc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "emulatedControllerTypeStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunshine emulates game controller via VigemBus, which support DS4 & Xbox360. \n- Xbox360 does not support gyro.\n- When “both” is selected, the app will map built-in gyro as player0 & external game controller as player1"
+          }
+        }
+      }
+    },
+    "emulatedGyroModeDisablesBuiltinMotionControlTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turning this option on will disable Moonbeam's built-in motion control. If you need the app to convert gyroscope input directly into mouse or controller-stick signals, remember to turn this option off."
+          }
+        }
+      }
+    },
+    "Enable Metal Renderer?" : {
+      "extractionState" : "stale",
+      "shouldTranslate" : false
+    },
+    "Enable PiP" : {
+      "extractionState" : "manual"
+    },
+    "enableOswForNativeTouchSwitchTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disabling this option will turn off the on-screen controls and physical mouse.\nApple Pencil will also be unable to function properly."
+          }
+        }
+      }
+    },
+    "Enhanced Touch Control for Genshin Game Streaming" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enhanced Touch Control for Genshin Game Streaming"
+          }
+        }
+      }
+    },
+    "Enter a new command and alias" : {
+      "extractionState" : "manual"
+    },
+    "Enter brush keyboard shortcut:" : {
+      "extractionState" : "manual"
+    },
+    "Enter Custom Resolution" : {
+      "extractionState" : "manual"
+    },
+    "Enter eraser keyboard shortcut:" : {
+      "extractionState" : "manual"
+    },
+    "Enter host IP for Moonbeam TV from iPhone/iPad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter host IP for Moonbeam TV from iPhone/iPad"
+          }
+        }
+      }
+    },
+    "Enter IP address to add host manually" : {
+      "extractionState" : "manual"
+    },
+    "Enter label(optional)" : {
+      "extractionState" : "manual"
+    },
+    "Enter picture-in-picture mode" : {
+      "extractionState" : "manual"
+    },
+    "Enter PiP" : {
+      "extractionState" : "manual"
+    },
+    "Enter the command & alias label" : {
+      "extractionState" : "manual"
+    },
+    "Enter the name you want to save this profile as" : {
+      "extractionState" : "manual"
+    },
+    "Enter the relative height of the soft keyboard according to the scale (make sure app is in landscape fullscreen mode):" : {
+      "extractionState" : "manual"
+    },
+    "Enter_PIN_Msg" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nEnter the following PIN on the host machine: %@\n\nIf your host PC is running Sunshine, navigate to the Sunshine web UI to enter the PIN"
+          }
+        }
+      }
+    },
+    "enterSqueezeReleaseShort" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter shortcut on squeeze release\nIf you want squeeze-press shortcut keys pressed until release, enter 'null':"
+          }
+        }
+      }
+    },
+    "Eraser shortcut" : {
+      "extractionState" : "manual"
+    },
+    "Eraser Shortcut" : {
+      "extractionState" : "manual"
+    },
+    "Example: b, ctrl+b, alt+b ..." : {
+      "extractionState" : "manual"
+    },
+    "Example: e, ctrl+e, alt+e ..." : {
+      "extractionState" : "manual"
+    },
+    "execute" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Execute"
+          }
+        }
+      }
+    },
+    "exit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exit"
+          }
+        }
+      }
+    },
+    "Exit" : {
+      "extractionState" : "manual"
+    },
+    "Exit Directly" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exit Directly"
+          }
+        }
+      }
+    },
+    "Expands setting menu during streaming" : {
+      "extractionState" : "manual"
+    },
+    "Experimental" : {
+      "extractionState" : "manual"
+    },
+    "Export" : {
+      "extractionState" : "manual"
+    },
+    "External Display Mode" : {
+      "extractionState" : "manual"
+    },
+    "External Display Only" : {
+      "extractionState" : "manual"
+    },
+    "externalDisplayModeStackDoc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "externalDisplayModeStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nKeyboard Shortcuts for Moonbeam (Desktop Mode):\n\nCtrl + Alt + Shift + D — Disconnect the current session\n\nCtrl + Alt + Shift + Q — Disconnect the current session and quit current app\n\nCtrl + Alt + Shift + S — Expand the settings menu\n\nCtrl + Alt + Shift + O — Toggle the statistics overlay\n\nCtrl + Alt + Shift + C — Toggle mouse pointer visibility"
+          }
+        }
+      }
+    },
+    "Failed to import profiles" : {
+      "extractionState" : "manual"
+    },
+    "Failed to quit app. If this app was started by another device, you'll need to quit from that device." : {
+      "extractionState" : "manual"
+    },
+    "Failed to resolve host." : {
+      "extractionState" : "manual"
+    },
+    "Favorite Settings" : {
+      "extractionState" : "manual"
+    },
+    "Favorites" : {
+      "extractionState" : "manual"
+    },
+    "Finished" : {
+      "extractionState" : "manual"
+    },
+    "Finished!" : {
+      "extractionState" : "manual"
+    },
+    "First Launch Tips" : {
+      "extractionState" : "manual"
+    },
+    "firstLaunchTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\n1. By default, The widget menu button will be automatically docked to bottom edge, then become almost transparent after staying idle for 2 seconds. \nThis timeout can be changed by entering “Edit” in the widget menu.\n\n2. From %@ edge, slide %d%% screen width to open settings menu\n\n3. From %@ edge, slide %d%% screen width to open toolbox menu\n\n4. Slide from top 40%% of screen edge to avoid sending touch events to PC side"
+          }
+        }
+      }
+    },
+    "firstPressureCurvePersistTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pressure curve saved with current game profile. To switch game profile, tap the [gamepad icon] on navigation bar.\nWhen you switch game profile, pressure curve will change too."
+          }
+        }
+      }
+    },
+    "Floating Keyboard Button" : {
+      "extractionState" : "manual"
+    },
+    "Floating keyboard not supported" : {
+      "extractionState" : "manual"
+    },
+    "focusNavigation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focus Navigation"
+          }
+        }
+      }
+    },
+    "Folder" : {
+      "extractionState" : "manual"
+    },
+    "Folder Button" : {
+      "extractionState" : "manual"
+    },
+    "folderButtonModeTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder button supports the following modes:\n\n- Slide and hold: Expands while pressed and collapses when released. Double-tap and hold to drag during streaming.\n\n- Movable: Tap to toggle expand/collapse. Long press to enter draggable mode.\n\n- Normal: Tap to toggle expand/collapse state. Cannot be dragged and moved during streaming."
+          }
+        }
+      }
+    },
+    "folderTutorialTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nCollect widgets into folder: drag other widgets (buttons or touchpads). Release when the touch point enters the folder’s bounding frame.\n\n- When the folder is unfolded, the collected widget will snap back to its original position. Otherwise, the collected widget will be hidden\n\n- Drag a sub-widget or a folder over the trash icon (do not release) to detach it from the collection.\n\n- The [Widgets] folder button (you just selected) can be dragged & relocated during streaming by quick double tap and keep holding-down."
+          }
+        }
+      }
+    },
+    "folderTutorialUrl" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "Force pencil entering hovering on host" : {
+      "extractionState" : "manual"
+    },
+    "Frame Pacing" : {
+      "extractionState" : "manual"
+    },
+    "Fine-Tune Frame Rate" : {
+      "extractionState" : "manual"
+    },
+    "Frame Rate" : {
+      "extractionState" : "manual"
+    },
+    "frameInterpolationResolutionTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- In general, higher interpolation resolutions require more processing power.\n\n- Most devices with A15 or newer chips can interpolate 60 FPS to 120 FPS at the default interpolation resolution (around 720p).\nRecommended configurations for your reference:\niPhone 13 Pro (A15) - 1344 × 624\niPad Pro 2024 (M4) - 1440 × 992\n\n- Upgrade to iOS 27 to unlock interpolation resolutions above 720p.\n\n- If you experience increased input latency, stuttering, or other issues, lower the interpolation resolution.\n\n- There is always a setting that balances image quality and performance for stable frame interpolation.\n\n- Older models may not be able to initiate the interpolator(such as A12 SoC devices)"
+          }
+        }
+      }
+    },
+    "framePacingStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Off = no frame pacing, previously “Lowest Latency”.\n\n- Legacy, previously “Smoothest Video” (though it’s not the smoothest option anymore)"
+          }
+        }
+      }
+    },
+    "Frames to Buffer" : {
+      "extractionState" : "manual"
+    },
+    "Frames to buffer: %ld" : {
+      "extractionState" : "manual"
+    },
+    "From the player community, to the player community." : {
+      "extractionState" : "manual"
+    },
+    "Full Color Range" : {
+      "extractionState" : "manual"
+    },
+    "Full-Screen" : {
+      "extractionState" : "manual"
+    },
+    "FullScr/Window" : {
+      "extractionState" : "manual"
+    },
+    "Functional Widgets" : {
+      "extractionState" : "manual"
+    },
+    "Functional widgets cannot be combined with other functional widgets" : {
+      "extractionState" : "manual"
+    },
+    "Functional widgets cannot be combined with touchpad controls" : {
+      "extractionState" : "manual"
+    },
+    "G8+ MFi Regression" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G8+ MFi Regression"
+          }
+        }
+      }
+    },
+    "G8PlusMFiRegressionTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dear G8+ MFi controller user, due to Apple App Review requirements, Moonbeam updates have had to remove the MFi-protocol vibration feature for this controller. We sincerely apologize. As a temporary workaround, you may install the TestFlight version where this functionality remains unaffected. Whether this feature can be restored in a future version depends on Moonbeam obtaining MFi authorization from the controller manufacturer."
+          }
+        }
+      }
+    },
+    "Game Profile" : {
+      "extractionState" : "manual"
+    },
+    "Game Profiles" : {
+      "extractionState" : "manual"
+    },
+    "gameControllerRequiredTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please connect a game controller to use this app. If you have not paired a controller yet, quit the app to complete pairing."
+          }
+        }
+      }
+    },
+    "Gamepad" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad A" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad B" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad Down" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad Home" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad Left" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad Right" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad Up" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad X" : {
+      "extractionState" : "manual"
+    },
+    "Gamepad Y" : {
+      "extractionState" : "manual"
+    },
+    "gamepadOverlayFeatureTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hello! I'm the Moonbeam gamepad live feedback overlay. \n\n1. You can use the \"🎮 overlay” button in the widget menu to turn me on or off.\n\n2. I can be resized by double-tap or two-finger pinch, and moved by dragging directly."
+          }
+        }
+      }
+    },
+    "gameProfileIntroduction" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Long press a game profile to reorder.\n\n- The on-screen widget layout (including the virtual gamepad, virtual buttons, etc.), as well as the options in the settings menu marked with a [gamepad icon] (such as motion control settings), are all saved in the game profile.\n\n- To switch game profile during streaming, swipe inward from the %@ edge of the screen by %@ of screen width, open [Switch Game Profile] in the toolbox menu"
+          }
+        }
+      }
+    },
+    "gameProfileStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This setting is saved in [Game Profile]. To open game profile selector:\n- Tap the gamepad icon on navigation bar\n- While streaming, swipe inward from the %@ edge of the screen by %@ of screen width, open [Switch Game Profile] in the toolbox menu\n- Also available by controller radial menu -> [more options]"
+          }
+        }
+      }
+    },
+    "gamingLayoutFolderTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best way to edit your gaming widgets for this universal template:\n\n- Edit on another profile instead of current complicated layout\n- Unfold current folder\n- Tap “clear” to remove sub-widgets\n- Tap “import” and select the edited target profile\n- Gaming widgets will be imported to current folder\n(“Widgets”, “Layouts” & “Edit layout” buttons will be filtered automatically)"
+          }
+        }
+      }
+    },
+    "Gesture Sliding Distance" : {
+      "extractionState" : "manual"
+    },
+    "Gestures" : {
+      "extractionState" : "manual"
+    },
+    "Globe Key as Escape" : {
+      "extractionState" : "manual"
+    },
+    "streamProfileStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A profile holds the resolution, frame rate, bitrate, codec and HDR settings below. Changing those settings saves them into the selected profile, and switching profiles shows that profile's settings. New makes a copy of the selected profile; Edit renames or deletes it."
+          }
+        }
+      }
+    },
+    "trackpadPinchZoomsStreamStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A trackpad pinch magnifies the stream on this device instead of being sent to the PC as a touchpad pinch. Two-finger scroll and rotate still go to the PC when it supports touchpad input."
+          }
+        }
+      }
+    },
+    "swapCommandControlStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sends Cmd as Ctrl and Ctrl as Cmd (the Windows key) from a hardware keyboard, so Cmd+C and Cmd+V copy and paste on a Windows PC. If you already swapped these keys in iPadOS Settings › General › Keyboard › Hardware Keyboard › Modifier Keys, this may swap them back."
+          }
+        }
+      }
+    },
+    "matchAppIconStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The home-screen icon switches to the theme's color. iOS shows a short \"You have changed the icon\" message each time it switches, including when Auto Holidays changes the theme. Moonbeam Dev keeps its DEV icon."
+          }
+        }
+      }
+    },
+    "colorThemeStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changes the accent color and tints the home screens. Moonbeam (the default) is a night sky with twinkling stars; Original is the plain blue look. Holiday themes add a light animation (snow, leaves, hearts, confetti...) on the home screens, never while streaming. Auto Holidays switches to the matching holiday theme around each holiday and uses Moonbeam the rest of the year. Animations follow Reduce Motion."
+          }
+        }
+      }
+    },
+    "globeAsEscapeStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disable this if you’re not using a Magic Keyboard for iPad without an escape key."
+          }
+        }
+      }
+    },
+    "Go for TestFlight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go for TestFlight"
+          }
+        }
+      }
+    },
+    "Go to Settings" : {
+      "extractionState" : "manual"
+    },
+    "Got it!" : {
+      "extractionState" : "manual"
+    },
+    "Got it! (%ld)" : {
+      "extractionState" : "manual"
+    },
+    "Gyro button" : {
+      "extractionState" : "manual"
+    },
+    "Gyro Button" : {
+      "extractionState" : "manual"
+    },
+    "Gyro button on controller" : {
+      "extractionState" : "manual"
+    },
+    "Gyro Mode" : {
+      "extractionState" : "manual"
+    },
+    "Gyro off while activated" : {
+      "extractionState" : "manual"
+    },
+    "Gyro on while activated" : {
+      "extractionState" : "manual"
+    },
+    "Gyro Sensitivity" : {
+      "extractionState" : "manual"
+    },
+    "Gyro Source" : {
+      "extractionState" : "manual"
+    },
+    "Gyro widgets cannot be combined with direction pad" : {
+      "extractionState" : "manual"
+    },
+    "gyroButtonTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is a gyro switch button\nBefore you start, please navigate to 'Settings Menu → Motion Control Section → Map Gyro to’ to confirm whether the gyroscope output is set to mouse or controller stick."
+          }
+        }
+      }
+    },
+    "gyroModeStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Gyro support for external game controllers is available on iOS 14+.\n\n- If a session is started with gyro mode disabled, it cannot be enabled during streaming."
+          }
+        }
+      }
+    },
+    "H.264" : {
+      "extractionState" : "manual"
+    },
+    "Haptic Engine" : {
+      "extractionState" : "manual"
+    },
+    "HD" : {
+      "extractionState" : "manual"
+    },
+    "HDR" : {
+      "extractionState" : "manual"
+    },
+    "hdrStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDR video stream decoding is not supported on current device"
+          }
+        }
+      }
+    },
+    "Height" : {
+      "extractionState" : "manual"
+    },
+    "Height: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "HEVC" : {
+      "extractionState" : "manual"
+    },
+    "Hidden" : {
+      "extractionState" : "manual"
+    },
+    "Hide App" : {
+      "extractionState" : "manual"
+    },
+    "highBitrateTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You have just set a high streaming bitrate.\nHigh-bitrate streaming requires the following essential conditions to achieve the best streaming experience:\n\n1. Separate the 2.4GHz and 5GHz Wi-Fi networks to ensure that your device connects to 5GHz Wi-Fi.\n\n2. Connect the PC host to a wired LAN connection.\n\n3. If connecting the PC to wired Ethernet is not possible, you can still achieve a good streaming experience in non-gaming scenarios such as drawing and office work. However, please lower the bitrate to avoid exceeding the wireless duplex throughput capacity of your Wi-Fi AP/router.\n\n4. If you are unfamiliar with how Apple Wireless Direct Link may cause streaming stuttering, click \"Learn More\"."
+          }
+        }
+      }
+    },
+    "Highlight alpha" : {
+      "extractionState" : "manual"
+    },
+    "Highlight opacity" : {
+      "extractionState" : "manual"
+    },
+    "Highlight opacity: %.2f" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Highlight opacity: %.2f  "
+          }
+        }
+      }
+    },
+    "Highlight size" : {
+      "extractionState" : "manual"
+    },
+    "Highlight size: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "Hold down" : {
+      "extractionState" : "manual"
+    },
+    "Hold until release" : {
+      "extractionState" : "manual"
+    },
+    "holdToNavSection" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold for Section Navigation"
+          }
+        }
+      }
+    },
+    "holdToReorder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold to Reorder"
+          }
+        }
+      }
+    },
+    "Host information updated" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The address has been added to the host. You won’t need to enter it manually next time."
+          }
+        }
+      }
+    },
+    "Host MAC unknown, unable to send WOL Packet" : {
+      "extractionState" : "manual"
+    },
+    "Host View" : {
+      "extractionState" : "manual"
+    },
+    "Hosts" : {
+      "extractionState" : "manual"
+    },
+    "Hovering Disabled" : {
+      "extractionState" : "manual"
+    },
+    "I'm an artist" : {
+      "extractionState" : "manual"
+    },
+    "Import" : {
+      "extractionState" : "manual"
+    },
+    "Important Tips" : {
+      "extractionState" : "manual"
+    },
+    "In-app-purchase not available" : {
+      "extractionState" : "manual"
+    },
+    "In-app-purchase not available on this device." : {
+      "extractionState" : "manual"
+    },
+    "Indicator offset: %.0f" : {
+      "extractionState" : "manual"
+    },
+    "inputAccessoryBarTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After long-pressing any button for 2 seconds, you can drag to reorder buttons or delete them."
+          }
+        }
+      }
+    },
+    "Insert trigger interval" : {
+      "extractionState" : "manual"
+    },
+    "Inspired by RC hobby transmitters" : {
+      "extractionState" : "manual"
+    },
+    "Interpolation failed for an unknown reason." : {
+      "extractionState" : "manual"
+    },
+    "Interpolation overhead is too high. Falling back to normal mode." : {
+      "extractionState" : "manual"
+    },
+    "Interpolation Resolution" : {
+      "extractionState" : "manual"
+    },
+    "Interpolator error:" : {
+      "extractionState" : "manual"
+    },
+    "Interpolator started." : {
+      "extractionState" : "manual"
+    },
+    "Interval of Multi-Touch Move Events: %d μs" : {
+      "extractionState" : "manual"
+    },
+    "Invalid Input" : {
+      "extractionState" : "manual"
+    },
+    "invalidButtonModeTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This button is not applicable in this mode."
+          }
+        }
+      }
+    },
+    "joinCommunity" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Join our Discord"
+          }
+        }
+      }
+    },
+    "Keyboard / Mouse" : {
+      "extractionState" : "manual"
+    },
+    "Keyboard/Mouse Connected" : {
+      "extractionState" : "manual"
+    },
+    "keyboard&MouseStreamingTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nKeyboard Shortcuts for Moonbeam (Desktop Mode):\n\nCtrl(Control) + Alt(Opt) + Shift + D — Disconnect the current session\n\nCtrl(Control) + Alt(Opt) + Shift + Q — Disconnect the current session and quit current app\n\nCtrl(Control) + Alt(Opt) + Shift + S — Expand the settings menu\n\nCtrl(Control) + Alt(Opt) + Shift + O — Toggle the statistics overlay\n\nCtrl(Control) + Alt(Opt) + Shift + C — Toggle mouse pointer visibility\n\nBy default, the mouse cursor can’t be moved out of app window. To do this, please disconnect the current session, then go to Settings → Peripheral Section → Local Mouse Cursor, and select “Visible” (Note: you can’t control the camera in 3D games by this mode)"
+          }
+        }
+      }
+    },
+    "L/R Swapped" : {
+      "extractionState" : "manual"
+    },
+    "Label alpha" : {
+      "extractionState" : "manual"
+    },
+    "Label opacity" : {
+      "extractionState" : "manual"
+    },
+    "Label opacity: %.2f" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Label opacity: %.2f  "
+          }
+        }
+      }
+    },
+    "Label: " : {
+      "extractionState" : "manual"
+    },
+    "Later" : {
+      "extractionState" : "manual"
+    },
+    "launch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launch"
+          }
+        }
+      }
+    },
+    "Launch" : {
+      "extractionState" : "manual"
+    },
+    "Launch App" : {
+      "extractionState" : "manual"
+    },
+    "Launch Now" : {
+      "extractionState" : "manual"
+    },
+    "launchPairWake" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launch / Pair / Wake"
+          }
+        }
+      }
+    },
+    "Layout of the Default profile can not be changed" : {
+      "extractionState" : "manual"
+    },
+    "layoutToolTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to the world of touch control game streaming!\n\n- The “Default” layout can’t be modified, please tap the “tray / drawer” icon to duplicate it and edit the copy instead.\n\n-  Please carefully read the one-time pop-up tips that appear during use. They will help you understand how to use this layout tool."
+          }
+        }
+      }
+    },
+    "LB/L1" : {
+      "extractionState" : "manual"
+    },
+    "Learn more" : {
+      "extractionState" : "manual"
+    },
+    "Learn More" : {
+      "extractionState" : "manual"
+    },
+    "left" : {
+      "extractionState" : "manual"
+    },
+    "Left" : {
+      "extractionState" : "manual"
+    },
+    "Left Arrow" : {
+      "extractionState" : "manual"
+    },
+    "Left Button" : {
+      "extractionState" : "manual"
+    },
+    "Left Click Delay" : {
+      "extractionState" : "manual"
+    },
+    "Left Stick Minimum Offset" : {
+      "extractionState" : "manual"
+    },
+    "Left stick pad" : {
+      "extractionState" : "manual"
+    },
+    "Left stick wheel" : {
+      "extractionState" : "manual"
+    },
+    "Left trigger pad" : {
+      "extractionState" : "manual"
+    },
+    "leftButton" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Left Button"
+          }
+        }
+      }
+    },
+    "Legacy" : {
+      "extractionState" : "manual"
+    },
+    "legacyFramePacingTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legacy Frame Pacing and No Frame Pacing modes may reduce streaming performance or cause frequent jitter and stuttering, and do not support screen-off keep-alive or background streaming without Picture-in-Picture. \n\nTap [Confirm] to continue.\nTap [Cancel] to return to Queue Buffering mode."
+          }
+        }
+      }
+    },
+    "Light" : {
+      "extractionState" : "manual"
+    },
+    "Load" : {
+      "extractionState" : "manual"
+    },
+    "loadOswConfigTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Tap the drawer icon to duplicate the default profile, since it could be overwritten after app update.\n\n- Tap to load configs for each widget.\n\n- To ensure smooth gameplay without interference:\n   - Disable All gestures in: Settings → Multitasking & Gestures\n   - Disable Settings → Accessibility → Touch → AssistiveTouch\n   - Disable Settings → Accessibility → Zoom\n\n- We recommend using new widgets instead of legacy on-screen controls."
+          }
+        }
+      }
+    },
+    "Local Keyboard Toggle Disabled" : {
+      "extractionState" : "manual"
+    },
+    "Local Mouse Cursor" : {
+      "extractionState" : "manual"
+    },
+    "Local Volume" : {
+      "extractionState" : "manual"
+    },
+    "localMousePointerModeStackDoc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "localMousePointerModeStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Captured: mouse pointer captured & limited within app window\n\n- Hidden: local mouse pointer is hidden.\n\n- Visible: local mouse pointer is visible to reduce the feeling of latency\n\nDo not select hidden/visible for any game play that uses mouse for camera control."
+          }
+        }
+      }
+    },
+    "Long press [%@] to activate controller menu" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Long press [%@] to activate controller menu"
+          }
+        }
+      }
+    },
+    "lowest latency" : {
+      "extractionState" : "manual"
+    },
+    "LS wheel must be placed alone" : {
+      "extractionState" : "manual"
+    },
+    "LS/L3 button" : {
+      "extractionState" : "manual"
+    },
+    "LStick" : {
+      "extractionState" : "manual"
+    },
+    "LStickX" : {
+      "extractionState" : "manual"
+    },
+    "LStickY" : {
+      "extractionState" : "manual"
+    },
+    "Lsvpad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Left Stick"
+          }
+        }
+      }
+    },
+    "LsWheel cannot be combined with other widgets" : {
+      "extractionState" : "manual"
+    },
+    "LT/L2 button" : {
+      "extractionState" : "manual"
+    },
+    "Magnifier" : {
+      "extractionState" : "manual"
+    },
+    "magnifierPersistTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stream view offset & scale are saved in the game profile."
+          }
+        }
+      }
+    },
+    "magnifierTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Single touch pans stream view; two-finger pinch zooms stream view. Double tap to reset.\n\nMetal rendering does not support magnifier widget."
+          }
+        }
+      }
+    },
+    "Manual_Add_Host_Fail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not connect to host.\n\nIf you're hosting using Sunshine, ensure it is running properly. If you're using a non-default port, you will need to include that here."
+          }
+        }
+      }
+    },
+    "Manually enter press duration in milliseconds" : {
+      "extractionState" : "manual"
+    },
+    "Manually enter trigger interval in milliseconds" : {
+      "extractionState" : "manual"
+    },
+    "Map Gyro to" : {
+      "extractionState" : "manual"
+    },
+    "mapGyroToStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- To map gyro directly to mouse/stick, must turn off DS4 gyro mapping in “Controller” section.\n\n- Motion control can be turned on & off by controller buttons or on-screen buttons"
+          }
+        }
+      }
+    },
+    "menuNavigation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu Navigation"
+          }
+        }
+      }
+    },
+    "Metal (Experimental)" : {
+      "extractionState" : "manual"
+    },
+    "metalRenderTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nWait!\n\n- Moonbeam's standard rendering mode already delivers extremely strong performance, on par with its own Metal rendering\n\n- Metal HDR rendering requires developer custom shaders, and regardless of any claims otherwise, no Metal renderer can reproduce the Moonbeam standard renderer’s device-calibrated HDR accuracy.\n\n- Metal rendering mode does not support PiP.\n\n- Tapping “Apply” means I acknowledge the above information."
+          }
+        }
+      }
+    },
+    "Microphone Permission" : {
+      "extractionState" : "manual"
+    },
+    "Middle Button" : {
+      "extractionState" : "manual"
+    },
+    "Minimum Offset (Gyro→Stick)" : {
+      "extractionState" : "manual"
+    },
+    "Minimum offset: %.0f" : {
+      "extractionState" : "manual"
+    },
+    "Minimum stick offset (0~32766)" : {
+      "extractionState" : "manual"
+    },
+    "ML_TEST_RESULT_INCONCLUSIVE" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The network test could not be performed because none of the connection testing servers were reachable. Check your Internet connection or try again later."
+          }
+        }
+      }
+    },
+    "Modify" : {
+      "extractionState" : "manual"
+    },
+    "Most devices currently perform frame interpolation using 8-bit YUV 4:2:0 video-range buffers. If HDR or YUV 4:4:4 is enabled, both source and intermediate frames may be processed and rendered in this pixel format, while HDR color characteristics and metadata are preserved." : {
+      "extractionState" : "manual"
+    },
+    "Motion Control" : {
+      "extractionState" : "manual"
+    },
+    "Mouse" : {
+      "extractionState" : "manual"
+    },
+    "Mouse Pointer Velocity: %d%%" : {
+      "extractionState" : "manual"
+    },
+    "mouse widgets" : {
+      "extractionState" : "manual"
+    },
+    "Mouse Widgets" : {
+      "extractionState" : "manual"
+    },
+    "MousePad" : {
+      "extractionState" : "manual"
+    },
+    "Move the stick you want to use for mouse control. The other stick will be used for vertical and horizontal scrolling" : {
+      "extractionState" : "manual"
+    },
+    "moveCursor" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Cursor"
+          }
+        }
+      }
+    },
+    "Multi-Controller Mode" : {
+      "extractionState" : "manual"
+    },
+    "Mute in Background" : {
+      "extractionState" : "manual"
+    },
+    "name" : {
+      "extractionState" : "manual"
+    },
+    "Native Touch" : {
+      "extractionState" : "manual"
+    },
+    "Navigation Settings" : {
+      "extractionState" : "manual"
+    },
+    "NetTestFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your current network connection seems to be blocking remote session. Streaming may not work while connected to this network.\n\nThe following network ports were blocked:\n%s"
+          }
+        }
+      }
+    },
+    "NetTestOK" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This network does not appear to be blocking remote session. If you still have trouble connecting, check your PC's firewall settings."
+          }
+        }
+      }
+    },
+    "Network Error" : {
+      "extractionState" : "manual"
+    },
+    "Network Test Complete" : {
+      "extractionState" : "manual"
+    },
+    "New Command" : {
+      "extractionState" : "manual"
+    },
+    "New On-Screen Widget" : {
+      "extractionState" : "manual"
+    },
+    "newToolboxTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter the Toolbox edit mode and long press a card to reorder it. Controller users can follow the on-screen instructions in the bottom-right corner."
+          }
+        }
+      }
+    },
+    "nextItem" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next Item"
+          }
+        }
+      }
+    },
+    "No" : {
+      "extractionState" : "manual"
+    },
+    "No Pinch" : {
+      "extractionState" : "manual"
+    },
+    "No video received from host." : {
+      "extractionState" : "manual"
+    },
+    "No widget selected" : {
+      "extractionState" : "manual"
+    },
+    "Normal" : {
+      "extractionState" : "manual"
+    },
+    "Not enough room to insert trigger interval slots" : {
+      "extractionState" : "manual"
+    },
+    "Not interested" : {
+      "extractionState" : "manual"
+    },
+    "Nothing to Undo" : {
+      "extractionState" : "manual"
+    },
+    "null" : {
+      "extractionState" : "manual"
+    },
+    "Null" : {
+      "extractionState" : "manual"
+    },
+    "numpad" : {
+      "extractionState" : "manual"
+    },
+    "Numpad" : {
+      "extractionState" : "manual"
+    },
+    "NVIDIA GameStream End-of-Service" : {
+      "extractionState" : "manual"
+    },
+    "Off" : {
+      "extractionState" : "manual"
+    },
+    "Offline" : {
+      "extractionState" : "manual"
+    },
+    "Offline\n%@" : {
+      "extractionState" : "manual"
+    },
+    "ok" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Ok" : {
+      "extractionState" : "manual"
+    },
+    "OK" : {
+      "extractionState" : "manual"
+    },
+    "On-Screen Controls & Widgets" : {
+      "extractionState" : "manual"
+    },
+    "On-Screen Widgets" : {
+      "extractionState" : "manual"
+    },
+    "Online" : {
+      "extractionState" : "manual"
+    },
+    "Online - Not Paired\n%@" : {
+      "extractionState" : "manual"
+    },
+    "Online - Paired\n%@" : {
+      "extractionState" : "manual"
+    },
+    "Online Documentation" : {
+      "extractionState" : "manual"
+    },
+    "onScreenWidgetStackDoc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "onScreenWidgetStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moonbeam supports rich, powerful custom on screen widgets including keyboard buttons, gamepad button & joysticks, mouse touchpad & button. Check online document for detail."
+          }
+        }
+      }
+    },
+    "Opacity" : {
+      "extractionState" : "manual"
+    },
+    "Opacity: %.2f" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opacity: %.2f   "
+          }
+        }
+      }
+    },
+    "Open on-screen widget layout tool" : {
+      "extractionState" : "manual"
+    },
+    "Open Settings in Streaming" : {
+      "extractionState" : "manual"
+    },
+    "Open Toolbox in Streaming" : {
+      "extractionState" : "manual"
+    },
+    "Open Moonbeam Target" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Moonbeam Target"
+          }
+        }
+      }
+    },
+    "Opens pencil pressure curve tool" : {
+      "extractionState" : "manual"
+    },
+    "Optimize Game Settings" : {
+      "extractionState" : "manual"
+    },
+    "optimizeGamesStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommended to keep this option enabled. Sunshine relies on it to load preset parameters."
+          }
+        }
+      }
+    },
+    "optional" : {
+      "extractionState" : "manual"
+    },
+    "Options" : {
+      "extractionState" : "manual"
+    },
+    "Originally designed & coded by True Zhuanjia with pride" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originally designed & coded by True Zhuanjia with pride"
+          }
+        }
+      }
+    },
+    "Others" : {
+      "extractionState" : "manual"
+    },
+    "Paddle1" : {
+      "extractionState" : "manual"
+    },
+    "Paddle2" : {
+      "extractionState" : "manual"
+    },
+    "Paddle3" : {
+      "extractionState" : "manual"
+    },
+    "Paddle4" : {
+      "extractionState" : "manual"
+    },
+    "Pair" : {
+      "extractionState" : "manual"
+    },
+    "Pairing" : {
+      "extractionState" : "manual"
+    },
+    "Pairing Failed" : {
+      "extractionState" : "manual"
+    },
+    "passthrough" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "passthrough"
+          }
+        }
+      }
+    },
+    "Passthrough Gestures" : {
+      "extractionState" : "manual"
+    },
+    "Pen Pressure Curve" : {
+      "extractionState" : "manual"
+    },
+    "Pencil" : {
+      "extractionState" : "manual"
+    },
+    "Pencil hover" : {
+      "extractionState" : "manual"
+    },
+    "Pencil Mode" : {
+      "extractionState" : "manual"
+    },
+    "Pencil Pro Pack" : {
+      "extractionState" : "manual"
+    },
+    "Pencil Tip Offset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pencil Tip Offset"
+          }
+        }
+      }
+    },
+    "Pencil tip offset saved" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pencil tip offset saved"
+          }
+        }
+      }
+    },
+    "pencilKeyboardCmdURL" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "pencilModeStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This function is available without purchasing [Drawing Toolkit]."
+          }
+        }
+      }
+    },
+    "PencilProPackDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Purchase [%@] for:\n-  Pro-level pencil pressure curve tool.\n- Improved stroke transmission & responsiveness,  and user-defined keyboard/mouse shortcut for double tap & squeeze, in the remote drawing workflow.\n- Exclusive drawing-related on-screen buttons.\n- And more …\nNote: basic pencil function remains available without purchasing this add-on component."
+          }
+        }
+      }
+    },
+    "PencilProPackLowOSVersionTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pencil Pro Pack is coming soon on iOS 12–14."
+          }
+        }
+      }
+    },
+    "PencilProPackURL" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "pencilTickStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimizes stroke transmission and responsiveness in remote drawing workflows"
+          }
+        }
+      }
+    },
+    "Performance" : {
+      "extractionState" : "manual"
+    },
+    "Performance Graph  " : {
+      "extractionState" : "manual"
+    },
+    "Performance Graphs - Opacity: %ld%%" : {
+      "extractionState" : "manual"
+    },
+    "performanceGraphStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Displays frametime and buffer health metrics. Adjust the opacity if they obscure parts of the screen."
+          }
+        }
+      }
+    },
+    "Peripherals" : {
+      "extractionState" : "manual"
+    },
+    "Physical Mouse Wheel Scroll" : {
+      "extractionState" : "manual"
+    },
+    "physicaStickMinOffsetTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Also known as deadzone boost"
+          }
+        }
+      }
+    },
+    "Pick a game/on-screen-widget profile" : {
+      "extractionState" : "manual"
+    },
+    "Pick profile" : {
+      "extractionState" : "manual"
+    },
+    "Pinch Sensitivity" : {
+      "extractionState" : "manual"
+    },
+    "pipDisabled" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please enable Picture in Picture in both System Settings and the app settings."
+          }
+        }
+      }
+    },
+    "pipNotSupported" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Picture in Picture is not supported by the system."
+          }
+        }
+      }
+    },
+    "pipStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Enable auto picture-in-picture by switching on Settings -> Multitasking & Gestures -> Start PiP Automatically.\n\n- PiP can be manually started in toolbox menu.\n\n- PiP connection timeout is also defined by  “Background Session” settings in “Others” section\n\n- PiP is available for iOS15+"
+          }
+        }
+      }
+    },
+    "Pitch factor: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "Pitch Sensitivity" : {
+      "extractionState" : "manual"
+    },
+    "Place the device flat on a surface and keep it still, then tap ‘Start’." : {
+      "extractionState" : "manual"
+    },
+    "Play Audio on PC" : {
+      "extractionState" : "manual"
+    },
+    "Please enable pressure curve in settings menu" : {
+      "extractionState" : "manual"
+    },
+    "Please select a sprint key" : {
+      "extractionState" : "manual"
+    },
+    "Pofiles imported" : {
+      "extractionState" : "manual"
+    },
+    "pointerVelocityDividerStackDoc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "pointerVelocityDividerStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensitivity divider line: used to separate the pass-through zone from the adjustment zone for touch-point movement speed in multi-touch games (e.g. Genshin Impact, Honkai: Star Rail). For details, see the online documentation."
+          }
+        }
+      }
+    },
+    "pointerVelocityFactorStackDoc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "pointerVelocityFactorStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touch Sensitivity: Adjusts the movement speed of touch points on the right half of the screen, allowing you to control in-game camera sensitivity (for Genshin Impact & Honkai: Star Rail). See the online documentation for details."
+          }
+        }
+      }
+    },
+    "Poor connection to PC" : {
+      "extractionState" : "manual"
+    },
+    "Portrait Stream Position" : {
+      "extractionState" : "manual"
+    },
+    "Preferred Codec" : {
+      "extractionState" : "manual"
+    },
+    "Press  🖥️  to quit app" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press  🖥️  to quit app"
+          }
+        }
+      }
+    },
+    "Press ‹ to quit app" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press ‹ to quit app"
+          }
+        }
+      }
+    },
+    "Press a button for keeping gyro active by holding down.\nYou can have 2 buttons for both press-toggle & hold-down switch." : {
+      "extractionState" : "manual"
+    },
+    "Press a button for switching gyro on & off with a press.\nYou can have 2 buttons for both press-toggle & hold-down switch." : {
+      "extractionState" : "manual"
+    },
+    "Press duration" : {
+      "extractionState" : "manual"
+    },
+    "Press duration: %d ms" : {
+      "extractionState" : "manual"
+    },
+    "Press the button for mouse left button" : {
+      "extractionState" : "manual"
+    },
+    "Press the button for mouse right button" : {
+      "extractionState" : "manual"
+    },
+    "Press-toggle" : {
+      "extractionState" : "manual"
+    },
+    "Pressed for %dms" : {
+      "extractionState" : "manual"
+    },
+    "Pressure curve" : {
+      "extractionState" : "manual"
+    },
+    "Pressure Curve" : {
+      "extractionState" : "manual"
+    },
+    "Pressure curve saved" : {
+      "extractionState" : "manual"
+    },
+    "Pressure Range Test" : {
+      "extractionState" : "manual"
+    },
+    "Pressure-range-test" : {
+      "extractionState" : "manual"
+    },
+    "pressureRangeTestTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This will reset the pressure curve. To proceed with the test, tap 'OK' to draw freely and vary pen pressure naturally."
+          }
+        }
+      }
+    },
+    "previousItem" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Previous Item"
+          }
+        }
+      }
+    },
+    "Profile %@ duplicated from current layout" : {
+      "extractionState" : "manual"
+    },
+    "Profile Default can not be overwritten" : {
+      "extractionState" : "manual"
+    },
+    "Profile name already exists" : {
+      "extractionState" : "manual"
+    },
+    "Profile name cannot be blank!" : {
+      "extractionState" : "manual"
+    },
+    "Profile updated successfully" : {
+      "extractionState" : "manual"
+    },
+    "Profile: %@" : {
+      "extractionState" : "manual"
+    },
+    "Profiles" : {
+      "extractionState" : "manual"
+    },
+    "profileSaveTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app update may overwrite the preset game profiles. If you just saved a preset profile, please duplicate it and modify the copy instead."
+          }
+        }
+      }
+    },
+    "PS" : {
+      "extractionState" : "manual"
+    },
+    "PS (Enhanced Haptics)" : {
+      "extractionState" : "manual"
+    },
+    "Purchase Now" : {
+      "extractionState" : "manual"
+    },
+    "Queue Buffering" : {
+      "extractionState" : "manual"
+    },
+    "Quit app" : {
+      "extractionState" : "manual"
+    },
+    "Quit App" : {
+      "extractionState" : "manual"
+    },
+    "Quit Now" : {
+      "extractionState" : "manual"
+    },
+    "Quit Running App" : {
+      "extractionState" : "manual"
+    },
+    "Quit Running App and Start" : {
+      "extractionState" : "manual"
+    },
+    "quitApp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit App"
+          }
+        }
+      }
+    },
+    "Quitting App Failed" : {
+      "extractionState" : "manual"
+    },
+    "Quitting application: %@" : {
+      "extractionState" : "manual"
+    },
+    "r - round/circle, s - square/rect" : {
+      "extractionState" : "manual"
+    },
+    "radialMenu" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radial Menu"
+          }
+        }
+      }
+    },
+    "radialMenuButtonTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please choose and press one of [Select, Start, bumpers, triggers, Xbox back paddles] as the radial menu button."
+          }
+        }
+      }
+    },
+    "RB/R1" : {
+      "extractionState" : "manual"
+    },
+    "Read Widget Instruction" : {
+      "extractionState" : "manual"
+    },
+    "readTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read Tip"
+          }
+        }
+      }
+    },
+    "Regular" : {
+      "extractionState" : "manual"
+    },
+    "relativeTouchSlideThresholdStackLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "Remember Menu Fold/Expand" : {
+      "extractionState" : "manual"
+    },
+    "Remove" : {
+      "extractionState" : "manual"
+    },
+    "Remove from Shortcuts" : {
+      "extractionState" : "manual"
+    },
+    "Remove from Top Shelf" : {
+      "extractionState" : "manual"
+    },
+    "Remove Host" : {
+      "extractionState" : "manual"
+    },
+    "Remove Items" : {
+      "extractionState" : "manual"
+    },
+    "Removed from Shortcuts List" : {
+      "extractionState" : "manual"
+    },
+    "Removed from Top Shelf" : {
+      "extractionState" : "manual"
+    },
+    "Rendering Mode" : {
+      "extractionState" : "manual"
+    },
+    "Rendering Mode (Experimental)" : {
+      "extractionState" : "manual"
+    },
+    "renderingBackendStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Standard render has better performance on most devices now.\n\n- Changing the rendering mode takes effect the next time you start a stream.\n\n- Metal rendering is an experimental feature that may cause performance degradation on some devices.\n\n- Metal render currently is unable to handle HDR content correctly on most devices.\n\n- Metal rendering mode does not support PiP."
+          }
+        }
+      }
+    },
+    "Replace mouse button action in single point touch mode with another button temporarily" : {
+      "extractionState" : "manual"
+    },
+    "Reset" : {
+      "extractionState" : "manual"
+    },
+    "Reset EQ" : {
+      "comment" : "A button label that resets the haptic feedback equalizer to its default settings.",
+      "isCommentAutoGenerated" : true
+    },
+    "Reset the pen pressure curve by starting from the pen pressure test?" : {
+      "extractionState" : "manual"
+    },
+    "Resolution" : {
+      "extractionState" : "manual"
+    },
+    "Restart Required" : {
+      "extractionState" : "manual"
+    },
+    "Restore" : {
+      "extractionState" : "manual"
+    },
+    "Restore Purchase" : {
+      "extractionState" : "manual"
+    },
+    "Restored" : {
+      "extractionState" : "manual"
+    },
+    "Resume App" : {
+      "extractionState" : "manual"
+    },
+    "Resume Running App" : {
+      "extractionState" : "manual"
+    },
+    "Reverse Hold Button" : {
+      "extractionState" : "manual"
+    },
+    "Reversed" : {
+      "extractionState" : "manual"
+    },
+    "reverseHoldButtonStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When enabled, the gyro-hold button becomes a gyro-pause button: holding it down pauses the gyro, and releasing it reactivates it."
+          }
+        }
+      }
+    },
+    "right" : {
+      "extractionState" : "manual"
+    },
+    "Right" : {
+      "extractionState" : "manual"
+    },
+    "Right Arrow" : {
+      "extractionState" : "manual"
+    },
+    "Right Button" : {
+      "extractionState" : "manual"
+    },
+    "Right Stick Minimum Offset" : {
+      "extractionState" : "manual"
+    },
+    "Right stick wheel" : {
+      "extractionState" : "manual"
+    },
+    "Right trigger pad" : {
+      "extractionState" : "manual"
+    },
+    "rightButton" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Right Button"
+          }
+        }
+      }
+    },
+    "Roll → Left Stick" : {
+      "extractionState" : "manual"
+    },
+    "Roll factor: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "Roll Sensitivity" : {
+      "extractionState" : "manual"
+    },
+    "RS wheel must be placed alone" : {
+      "extractionState" : "manual"
+    },
+    "RS/R3 button" : {
+      "extractionState" : "manual"
+    },
+    "RStick" : {
+      "extractionState" : "manual"
+    },
+    "RStickX" : {
+      "extractionState" : "manual"
+    },
+    "RStickY" : {
+      "extractionState" : "manual"
+    },
+    "Rsvpad" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Right Stick"
+          }
+        }
+      }
+    },
+    "RsWheel cannot be combined with other widgets" : {
+      "extractionState" : "manual"
+    },
+    "RT/R2 button" : {
+      "extractionState" : "manual"
+    },
+    "Safe Area" : {
+      "extractionState" : "manual"
+    },
+    "Save" : {
+      "extractionState" : "manual"
+    },
+    "Save Changes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save Changes"
+          }
+        }
+      }
+    },
+    "Save changes before closing?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save changes before closing?"
+          }
+        }
+      }
+    },
+    "Saving over the 'Default' profile is not allowed" : {
+      "extractionState" : "manual"
+    },
+    "Scaled Stream Resolution" : {
+      "extractionState" : "manual"
+    },
+    "screenRotationTIp" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tips: Manually lock screen orientation to avoid display anomalies"
+          }
+        }
+      }
+    },
+    "Scroll Sensitivity" : {
+      "extractionState" : "manual"
+    },
+    "sdrPerformanceWorkaroundStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommended to enable when streaming in SDR.\nIf you experience overexposed visuals, restart the Sunshine service and disable this option."
+          }
+        }
+      }
+    },
+    "Searching for PCs on your network..." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Searching for PCs on your network..."
+          }
+        }
+      }
+    },
+    "Select" : {
+      "extractionState" : "manual"
+    },
+    "Select a game/on-screen-widget profile" : {
+      "extractionState" : "manual"
+    },
+    "Select at least one command before creating a widget" : {
+      "extractionState" : "manual"
+    },
+    "Select at least two button controls before inserting trigger intervals" : {
+      "extractionState" : "manual"
+    },
+    "Select brush shortcut keys" : {
+      "extractionState" : "manual"
+    },
+    "Select Control" : {
+      "extractionState" : "manual"
+    },
+    "Select eraser shortcut keys" : {
+      "extractionState" : "manual"
+    },
+    "Select Gyro Button" : {
+      "extractionState" : "manual"
+    },
+    "Select Host" : {
+      "extractionState" : "manual"
+    },
+    "Select New Host" : {
+      "extractionState" : "manual"
+    },
+    "Selected widgets are queued here in tap order." : {
+      "extractionState" : "manual"
+    },
+    "Send Dummy Event" : {
+      "extractionState" : "manual"
+    },
+    "sendDummyEventStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This fixes stuttering on some devices, particularly those on iPadOS 26."
+          }
+        }
+      }
+    },
+    "Sensitivity: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "SensitivityX: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "SensitivityY: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "Sent Wake-on-LAN" : {
+      "extractionState" : "manual"
+    },
+    "Set all" : {
+      "extractionState" : "manual"
+    },
+    "Set PC/Game resolution:" : {
+      "extractionState" : "manual"
+    },
+    "Set this" : {
+      "extractionState" : "manual"
+    },
+    "Setting added to favorite" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setting added to favorite"
+          }
+        }
+      }
+    },
+    "Setting already in favorites" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This setting is already in Favorites"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "extractionState" : "manual"
+    },
+    "Settings Menu" : {
+      "extractionState" : "manual"
+    },
+    "Shape" : {
+      "extractionState" : "manual"
+    },
+    "Shape: " : {
+      "extractionState" : "manual"
+    },
+    "Shortcut combo" : {
+      "extractionState" : "manual"
+    },
+    "Shortcuts" : {
+      "extractionState" : "manual"
+    },
+    "ShortcutsTab" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcuts"
+          }
+        }
+      }
+    },
+    "Show App" : {
+      "extractionState" : "manual"
+    },
+    "Show DeepLink" : {
+      "extractionState" : "manual"
+    },
+    "Simplified" : {
+      "extractionState" : "manual"
+    },
+    "simplifiedOsdText" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FPS: %6.2f    Dropped frames: %4.1f%%    Bitrate: %5.1f Mbps    Latency: %@"
+          }
+        }
+      }
+    },
+    "simplifiedOsdTextWithInterpolation" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FPS: %6.2f+%.2f    Dropped frames: %4.1f%%    Bitrate: %5.1f Mbps    Latency: %@"
+          }
+        }
+      }
+    },
+    "Single Point" : {
+      "extractionState" : "manual"
+    },
+    "Single Tap Sensitivity" : {
+      "extractionState" : "manual"
+    },
+    "Size" : {
+      "extractionState" : "manual"
+    },
+    "Size: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "Skill combo" : {
+      "extractionState" : "manual"
+    },
+    "Slide Distance for in-Stream Menu: %.2f * screen-width" : {
+      "extractionState" : "manual"
+    },
+    "Slide Distance Threshold" : {
+      "extractionState" : "manual"
+    },
+    "Slide From Left Edge" : {
+      "extractionState" : "manual"
+    },
+    "Slide From Right Edge" : {
+      "extractionState" : "manual"
+    },
+    "Slide threshold: %.1f   " : {
+      "extractionState" : "manual"
+    },
+    "slideHoldFolderButtonTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is a “slide-hold” folder button. During streaming, double-tap and keep holding to drag and reposition it."
+          }
+        }
+      }
+    },
+    "slideToSettingsDistanceStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A sufficient sliding distance ensures the menu is not triggered by unintentional touches."
+          }
+        }
+      }
+    },
+    "Slow connection to PC, Reduce your bitrate" : {
+      "extractionState" : "manual"
+    },
+    "Soft Keyboard Toolbar" : {
+      "extractionState" : "manual"
+    },
+    "SoftKeyboard" : {
+      "extractionState" : "manual"
+    },
+    "softKeyboardGestureStackDoc" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "softKeyboardGestureStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soft keyboard gesture is able to locate the remote typing area by the lowest touch point of your tap gesture to lift the stream view to proper height.\nCheck the online document for details."
+          }
+        }
+      }
+    },
+    "softKeyboardHeightStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The soft keyboard height obtained automatically by the system may be unreliable (especially with third-party keyboards), which can prevent the streaming view from being properly raised. Specifying the keyboard height can resolve this issue."
+          }
+        }
+      }
+    },
+    "Sprint and walk keys are set" : {
+      "extractionState" : "manual"
+    },
+    "Sprint key set. Select a walk key (optional, you can skip and create)" : {
+      "extractionState" : "manual"
+    },
+    "Square" : {
+      "extractionState" : "manual"
+    },
+    "Squeeze Shortcut" : {
+      "extractionState" : "manual"
+    },
+    "squeezePressShortcutPickerTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select shortcut keys on squeeze press"
+          }
+        }
+      }
+    },
+    "squeezeReleaseShortcutPickerTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select shortcut keys on squeeze release. To keep the previously selected keys pressed while squeezing, select “Null” on top right"
+          }
+        }
+      }
+    },
+    "squeezeShortcutStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcut on squeeze press: %@\nShortcut on squeeze release: %@"
+          }
+        }
+      }
+    },
+    "Standard" : {
+      "extractionState" : "manual"
+    },
+    "standardRenderTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Moonbeam's standard rendering mode already delivers extremely strong performance, on par with its own Metal rendering\n\n- Metal HDR rendering requires developer custom shaders, and regardless of any claims otherwise, no Metal renderer can reproduce the Moonbeam standard renderer’s device-calibrated HDR accuracy.\n\n- Metal rendering mode does not support PiP.\n\n- Tapping “Apply” means I acknowledge the above information."
+          }
+        }
+      }
+    },
+    "Start" : {
+      "extractionState" : "manual"
+    },
+    "Statistics Overlay" : {
+      "extractionState" : "manual"
+    },
+    "Stereo" : {
+      "extractionState" : "manual"
+    },
+    "Stereo (surround sound available for iOS18+)" : {
+      "extractionState" : "manual"
+    },
+    "Stereo(SDL)" : {
+      "extractionState" : "manual"
+    },
+    "Stick Offset" : {
+      "extractionState" : "manual"
+    },
+    "stickWheelLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "stickWheelTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is a left stick direction wheel. It is recommended to check the tutorial before use."
+          }
+        }
+      }
+    },
+    "streamDimensionScaleStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can use this setting to reduce the difference between the streaming resolution and the intermediate-frame resolution, minimizing interpolation-induced flickering for a more natural viewing experience."
+          }
+        }
+      }
+    },
+    "Streaming Radial Menu Delay" : {
+      "extractionState" : "manual"
+    },
+    "Streaming Target" : {
+      "extractionState" : "manual"
+    },
+    "streamingRadialMenuButtonTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press the same or a different button for controller navigation during streaming. [Home] button is also available.\n\nNote: if you want to designate the Home button, double tap to pass it through to Moonbeam app on iOS 26+.\nAlso, on iOS 27+, go to Settings -> General -> Game Controller -> Home Button Overrides, then add Moonbeam to enable direct Home button passthrough."
+          }
+        }
+      }
+    },
+    "Stroke start equalization depth: " : {
+      "extractionState" : "manual"
+    },
+    "Stroke start force scaling: " : {
+      "extractionState" : "manual"
+    },
+    "Stroke start hook filtering depth: " : {
+      "extractionState" : "manual"
+    },
+    "Stroke Type" : {
+      "extractionState" : "manual"
+    },
+    "Stylus" : {
+      "extractionState" : "manual"
+    },
+    "Successfully sent wake-up request. It may take a few moments for the PC to wake. If it never wakes up, ensure it's properly configured for Wake-on-LAN." : {
+      "extractionState" : "manual"
+    },
+    "supportLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "Swap A/B X/Y Buttons" : {
+      "extractionState" : "manual"
+    },
+    "Swap Yaw & Roll" : {
+      "extractionState" : "manual"
+    },
+    "swapYawAndRollStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enable this option when the controller moves together with the screen (e.g., when using a telescopic controller)"
+          }
+        }
+      }
+    },
+    "Switch Gyro by Controller" : {
+      "extractionState" : "manual"
+    },
+    "Switch on/off a floating gamepad overlay with live input feedback" : {
+      "extractionState" : "manual"
+    },
+    "System" : {
+      "extractionState" : "manual"
+    },
+    "tap" : {
+      "extractionState" : "manual"
+    },
+    "Tap" : {
+      "extractionState" : "manual"
+    },
+    "Tap 'OK' to set on-screen widget to 'Custom' and enable motion control." : {
+      "extractionState" : "manual"
+    },
+    "Tap %d Fingers to Change OSC Layout in Stream View" : {
+      "extractionState" : "manual"
+    },
+    "Tap any control to add it" : {
+      "extractionState" : "manual"
+    },
+    "Tap Exclusion Area Size for Custom OSC: %d%%" : {
+      "extractionState" : "manual"
+    },
+    "Tap to learn more" : {
+      "extractionState" : "manual"
+    },
+    "Tap to toggle" : {
+      "extractionState" : "manual"
+    },
+    "Tap where you're going to input text, view will be lifted automatically  " : {
+      "extractionState" : "manual"
+    },
+    "Temporarily disable touch input for stream view" : {
+      "extractionState" : "manual"
+    },
+    "Test Network" : {
+      "extractionState" : "manual"
+    },
+    "Text Input" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text Input"
+          }
+        }
+      }
+    },
+    "The connection was terminated, Error code: %@" : {
+      "extractionState" : "manual"
+    },
+    "Theme" : {
+      "extractionState" : "manual"
+    },
+    "There are no changes to undo" : {
+      "extractionState" : "manual"
+    },
+    "This device does not support frame interpolation." : {
+      "extractionState" : "manual"
+    },
+    "This functional widget cannot be combined with gamepad buttons" : {
+      "extractionState" : "manual"
+    },
+    "This functional widget cannot be combined with keyboard or mouse buttons" : {
+      "extractionState" : "manual"
+    },
+    "This is an experimental feature that may cause stuttering or freezing in the stream view." : {
+      "extractionState" : "manual"
+    },
+    "This system version does not support frame interpolation." : {
+      "extractionState" : "manual"
+    },
+    "This tip won't be shown again" : {
+      "extractionState" : "manual"
+    },
+    "This Moonbeam shortcut target is no longer available." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This Moonbeam shortcut target is no longer available."
+          }
+        }
+      }
+    },
+    "Tick Interval" : {
+      "extractionState" : "manual"
+    },
+    "Timed release" : {
+      "extractionState" : "manual"
+    },
+    "Tips" : {
+      "extractionState" : "manual"
+    },
+    "To Toggle Local Keyboard: Tap %d Fingers" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To Toggle Local Keyboard: Tap %d Fingers"
+          }
+        }
+      }
+    },
+    "Toggle Local Soft Keyboard" : {
+      "extractionState" : "manual"
+    },
+    "Toolbox" : {
+      "extractionState" : "manual"
+    },
+    "Touch" : {
+      "extractionState" : "manual"
+    },
+    "Touch Control" : {
+      "extractionState" : "manual"
+    },
+    "Touch Mode" : {
+      "extractionState" : "manual"
+    },
+    "Touch Mode - Double Tap to Drag, OSC Available" : {
+      "extractionState" : "manual"
+    },
+    "Touch Mode - For MacOS Direct Touch" : {
+      "extractionState" : "manual"
+    },
+    "Touch Mode - No OSC & Mouse Support" : {
+      "extractionState" : "manual"
+    },
+    "Touch Mode - With OSC & Mouse Support" : {
+      "extractionState" : "manual"
+    },
+    "Touch Point Tracking" : {
+      "extractionState" : "manual"
+    },
+    "Touch Pointer Velocity" : {
+      "extractionState" : "manual"
+    },
+    "Touch Pointer Velocity: %d%%" : {
+      "extractionState" : "manual"
+    },
+    "Touch Pointer Velocity: Scaled on %d%% of Right Screen" : {
+      "extractionState" : "manual"
+    },
+    "TouchBtn" : {
+      "extractionState" : "manual"
+    },
+    "touchModeStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Touchpad: Laptop-style controls. Double-tap and hold to drag, two-finger tap to right-click, two-finger swipe to scroll. Cannot be used for 3D games. Use the MousePad widget instead.\n\n- Native Touch: Use your PC as a Windows tablet. Not supported on macOS host.\n\n- Single Point: Provides a touchscreen-like experience on macOS."
+          }
+        }
+      }
+    },
+    "Touchpad" : {
+      "extractionState" : "manual"
+    },
+    "Touchpad button" : {
+      "extractionState" : "manual"
+    },
+    "Touchpad Gestures" : {
+      "extractionState" : "manual"
+    },
+    "Trackball" : {
+      "extractionState" : "manual"
+    },
+    "Trigger button cannot be combined with trigger pad" : {
+      "extractionState" : "manual"
+    },
+    "Trigger interval" : {
+      "extractionState" : "manual"
+    },
+    "Trigger interval cannot be inserted when WASDPAD or ARROWPAD is in the pool" : {
+      "extractionState" : "manual"
+    },
+    "Trigger interval slots are already inserted" : {
+      "extractionState" : "manual"
+    },
+    "Tutorial" : {
+      "extractionState" : "manual"
+    },
+    "tvOSManualIpTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap the touch surface in the iPhone/iPad Apple TV Remote, then enter the IP address on your iPhone/iPad."
+          }
+        }
+      }
+    },
+    "tvOSRemoteTextInputPlaceholder" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold [LT] to end with Enter. Or Type on iPhone"
+          }
+        }
+      }
+    },
+    "tvOSRemoteTextInputTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter text from iPhone/iPad · ❮ New line · ⏯︎ End text input"
+          }
+        }
+      }
+    },
+    "TYPE2FOLDER" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A folder that limits slide activation to its child widgets, suitable for compact layouts where sliding should avoid triggering surrounding widgets."
+          }
+        }
+      }
+    },
+    "Unable to detect purchased product: %@" : {
+      "extractionState" : "manual"
+    },
+    "Undo" : {
+      "extractionState" : "manual"
+    },
+    "unlockDisplayOrientationStackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPad is unable to lock run-time display orientation due to stage manager support. If necessary please manually lock display orientation."
+          }
+        }
+      }
+    },
+    "Unsupported on this device" : {
+      "extractionState" : "manual"
+    },
+    "Up Arrow" : {
+      "extractionState" : "manual"
+    },
+    "USB Hosts" : {
+      "extractionState" : "manual"
+    },
+    "Velocity-based left stick pad" : {
+      "extractionState" : "manual"
+    },
+    "Velocity-based right stick pad" : {
+      "extractionState" : "manual"
+    },
+    "velocityBasedTouchpadLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "velocityBasedTouchpadTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is a velocity based, transparent right stick touchpad (RsvPad) for 3D game camera control. Please increase the in-game right stick sensitivity first, then adjust the RsvPad sensitivity itself.\n\nCheck out the tutorial to learn how to set up the best control experience."
+          }
+        }
+      }
+    },
+    "Version %@" : {},
+    "verticalHorizontalScroll" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scroll"
+          }
+        }
+      }
+    },
+    "Video" : {
+      "extractionState" : "manual"
+    },
+    "Video Height" : {
+      "extractionState" : "manual"
+    },
+    "Video stream: %dx%d %.2f FPS (Codec: %@)\nNetwork dropped frames: %.2f%%\nAverage network latency: %@%@" : {
+      "extractionState" : "manual"
+    },
+    "Video Width" : {
+      "extractionState" : "manual"
+    },
+    "View All Apps" : {
+      "extractionState" : "manual"
+    },
+    "View Zoom" : {
+      "extractionState" : "manual"
+    },
+    "Visible" : {
+      "extractionState" : "manual"
+    },
+    "Waiting for controller..." : {
+      "extractionState" : "manual"
+    },
+    "Waiting for Game Controller ..." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting for Game Controller ..."
+          }
+        }
+      }
+    },
+    "Waiting for host system initialization" : {
+      "extractionState" : "manual"
+    },
+    "Wake PC" : {
+      "extractionState" : "manual"
+    },
+    "Walkmode threshold: %.0f   " : {
+      "extractionState" : "manual"
+    },
+    "WASD direction pad" : {
+      "extractionState" : "manual"
+    },
+    "Wheel\nDown" : {
+      "extractionState" : "manual"
+    },
+    "Wheel\nUp" : {
+      "extractionState" : "manual"
+    },
+    "WheelPad" : {
+      "extractionState" : "manual"
+    },
+    "Which side of the controller is this button on?" : {
+      "extractionState" : "manual"
+    },
+    "Widget config generated" : {
+      "extractionState" : "manual"
+    },
+    "Widget Picker" : {
+      "extractionState" : "manual"
+    },
+    "Widget Pool" : {
+      "extractionState" : "manual"
+    },
+    "Widget pool is full" : {
+      "extractionState" : "manual"
+    },
+    "widgetOperationBackward" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Widget Operation"
+          }
+        }
+      }
+    },
+    "widgetOperationForward" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Widget Operation"
+          }
+        }
+      }
+    },
+    "widgetPanelLink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "widgetPanelTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "- Tap the “Opacity” or “Border Width” label to reveal hidden features.\n\n- If batch edit is unavailable, tap & unfold the parent folder button"
+          }
+        }
+      }
+    },
+    "Width" : {
+      "extractionState" : "manual"
+    },
+    "Width: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "X Offset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "X Offset"
+          }
+        }
+      }
+    },
+    "X1" : {
+      "extractionState" : "manual"
+    },
+    "X2" : {
+      "extractionState" : "manual"
+    },
+    "Xbox + PS" : {
+      "extractionState" : "manual"
+    },
+    "Xbox 360" : {
+      "extractionState" : "manual"
+    },
+    "Y Offset" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Y Offset"
+          }
+        }
+      }
+    },
+    "Yaw factor: %.2f" : {
+      "extractionState" : "manual"
+    },
+    "Yaw Sensitivity" : {
+      "extractionState" : "manual"
+    },
+    "Yaw&Pitch → Right Stick" : {
+      "extractionState" : "manual"
+    },
+    "Yes" : {
+      "extractionState" : "manual"
+    },
+    "Your network connection isn't performing well. Reduce your video bitrate setting or try a faster connection." : {
+      "extractionState" : "manual"
+    },
+    "yourMotionControlSoution" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "YUV 4:4:4" : {
+      "extractionState" : "manual"
+    },
+    "yuv444StackTip" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When enabling YUV 4:4:4, it is recommended to also enable “SDR Performance Workaround.”"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

@@ -1,0 +1,25 @@
+Where the prebuilt static libraries come from
+
+opus:
+  Built from https://github.com/cgutman/moonlight-mobile-deps by official Moonlight's CI (AppVeyor).
+  Byte-for-byte identical to the copies in https://github.com/moonlight-stream/moonlight-ios (checked by SHA-256).
+
+SDL2 (lib/{iOS,iOS-Sim,tvOS,tvOS-Sim}/libSDL2.a and include/):
+  Built from the official SDL source, tag release-2.32.10 (https://github.com/libsdl-org/SDL), with:
+    xcodebuild -project Xcode/SDL/SDL.xcodeproj -target "Static Library-iOS" (or "Static Library-tvOS") \
+      -configuration Release -sdk <iphoneos|iphonesimulator|appletvos|appletvsimulator> \
+      ARCHS="arm64" (simulators: "arm64 x86_64") ONLY_ACTIVE_ARCH=NO \
+      IPHONEOS_DEPLOYMENT_TARGET=15.0 TVOS_DEPLOYMENT_TARGET=16.0 build
+  include/ is the release's include/ directory.
+
+FreeRDP (lib/{iOS,iOS-Sim}/{libfreerdp,libfreerdp-client,libwinpr}.a and include/):
+  FreeRDP 3.35.0 (Apache-2.0, see FreeRDP/LICENSE), from https://github.com/FreeRDP/FreeRDP/releases/tag/3.35.0.
+  Built with BuildScripts/build-freerdp.sh (CMake + Ninja, static, MinSizeRel, iOS 15.0) against the
+  OpenSSL.xcframework the app gets from Swift Package Manager:
+    BuildScripts/build-freerdp.sh <FreeRDP-src> <OpenSSL.xcframework> ios     <out>   # device, arm64
+    BuildScripts/build-freerdp.sh <FreeRDP-src> <OpenSSL.xcframework> ios-sim <out>   # simulator, arm64 only
+  then strip -S each .a. include/ is <out>/install/include/{freerdp3,winpr3}.
+  Not built yet: tvOS and x86_64 simulator slices.
+
+No FFmpeg: Moonbeam only used it to read the AV1 sequence header and build the av1C box,
+which VoidLink/Stream/AV1Config.c now does (tests: Tests/AV1Parsing). Don't bring it back.
