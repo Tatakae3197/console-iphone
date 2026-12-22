@@ -2,11 +2,14 @@
 
 Toque no ícone do iPhone e caia no Big Picture da Steam do seu PC, em tela cheia, como num console.
 
-É uma adaptação do [Moonbeam](https://github.com/cole-titze/moonbeam-ios) para uso pessoal. O motor de transmissão é o dele; as telas próprias ficam em `VoidLink/Console`. No PC, quem transmite é o [Vibepollo](https://github.com/Nonary/Vibepollo).
+São dois apps feitos um para o outro: o **Console do PC** instala e ajusta a transmissão com um clique, e o **Console do iPhone** abre o jogo.
 
-- [Instalar no iPhone](docs/instalar-no-iphone.md)
-- [Preparar o PC](docs/preparar-o-pc.md)
-- [Plano do projeto](ROADMAP.md)
+O do iPhone é uma adaptação do [Moonbeam](https://github.com/cole-titze/moonbeam-ios) para uso pessoal. O motor de transmissão é o dele; as telas próprias ficam em `VoidLink/Console`. O do PC fica em `pc/` e baixa o [Vibepollo](https://github.com/Nonary/Vibepollo) oficial, que é quem transmite.
+
+1. [Preparar o PC](docs/preparar-o-pc.md)
+2. [Instalar no iPhone](docs/instalar-no-iphone.md)
+
+[Plano do projeto](ROADMAP.md)
 
 ## Créditos e licença
 

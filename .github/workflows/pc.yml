@@ -46,5 +46,5 @@ jobs:
         run: |
           v="pc-v$(sed -n 's:.*<Version>\(.*\)</Version>.*:\1:p' "$RUNNER_TEMP/csproj")"
           gh release view "$v" >/dev/null 2>&1 && exit 0
-          gh release create "$v" "$RUNNER_TEMP/f/ConsolePC.exe" --target "$GITHUB_SHA" --title "Console para PC ${v#pc-v}" \
+          gh release create "$v" "$RUNNER_TEMP/f/ConsolePC.exe" --target "$GITHUB_SHA" --latest=false --title "Console para PC ${v#pc-v}" \
             --notes "Baixe o ConsolePC.exe, abra e clique em Deixar no máximo. SHA-256: $(cat "$RUNNER_TEMP/f/sha256.txt")"

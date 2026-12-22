@@ -2,20 +2,28 @@
 
 Só é preciso uma vez.
 
-1. **Baixe o Vibepollo 2.18.9** na [página oficial da versão](https://github.com/Nonary/Vibepollo/releases/tag/2.18.9), em Assets, no instalador do Windows. Não use sites como vibepollo.com, que não são do projeto.
-2. **Instale** e aceite os drivers de tela e controle virtuais. Se você já tiver Sunshine ou Apollo, desinstale antes.
-3. **Abra a página do Vibepollo** pelo ícone perto do relógio ou em `https://localhost:47990`. O navegador avisa que a página não é segura; é a do seu próprio PC, pode continuar. Crie um usuário e uma senha.
-4. **Confira os aplicativos.** Precisa existir o "Steam Big Picture", que já vem de fábrica.
-5. **Pareie.** Abra o Console no iPhone, escolha o PC e digite o código de quatro números na parte de PIN da página do Vibepollo.
+1. Baixe o **ConsolePC.exe** na [página de versões](https://github.com/Tatakae3197/console-iphone/releases/tag/pc-v0.1.0).
+2. Abra. Como o app não tem assinatura paga, o Windows pode mostrar um aviso azul: **Mais informações**, **Executar assim mesmo**. Depois, aceite o pedido de administrador.
+3. Clique em **Deixar no máximo**. Ele baixa o Vibepollo oficial, confere o arquivo, instala e ajusta tudo. A tela pode piscar.
+4. Abra o Console no iPhone, escolha o PC e digite no PC o código de quatro números.
 
-6. **Calibre o HDR, se quiser o brilho certo.** Com a transmissão aberta, rode no PC o app "Windows HDR Calibration", da Microsoft Store, olhando para o iPhone. O pico do 18 Pro Max é 1.600 nits. Sem isso o HDR funciona, mas os claros podem ficar estourados ou apagados.
+Pronto. Pode fechar a janela: a transmissão liga junto com o Windows. Deixe a Steam instalada, a sessão do Windows aberta e o PC no cabo de rede.
 
-Não mexa em mais nada. De fábrica, ele já cria uma tela virtual do tamanho pedido pelo iPhone, desliga o monitor durante o jogo e usa o codificador da placa AMD.
+Se você já tiver Sunshine, Apollo ou outra versão do Vibepollo, desinstale antes.
 
-Deixe a Steam instalada, a sessão do Windows aberta e o PC no cabo de rede.
+## O que ele ajusta
+
+- Tela virtual do tamanho pedido pelo iPhone, com o monitor desligado durante o jogo.
+- Pico de HDR de 1.600 nits, o do iPhone 18 Pro Max.
+- Codificador da placa AMD no modo de qualidade, sem os recursos que somam atraso.
+- AV1 e HEVC liberados e nenhum teto de bitrate.
+
+## Usar com o Moonlight comum
+
+Também funciona. No Moonlight, ajuste uma vez: resolução na nativa da tela, 120 FPS, 150 Mbps, HEVC e HDR ligado. O Console do iPhone já vem assim, e com AV1.
 
 ## Se algo der errado
 
-- **O antivírus reclama:** o próprio projeto avisa que isso pode acontecer. Confira se o arquivo veio da página acima.
-- **O iPhone não acha o PC:** permita o Vibepollo no firewall do Windows, em redes privadas.
-- **O monitor não volta:** encerre pelo menu do Console. Se continuar apagado, reinicie o PC.
+- **O monitor não volta:** abra o Console do PC e clique em **Meu monitor não voltou**. Se não der para enxergar, reinicie o PC.
+- **O iPhone não acha o PC:** confira se a rede está como privada no Windows.
+- **O antivírus reclama:** o projeto Vibepollo avisa que isso pode acontecer. O app só instala o arquivo se ele for idêntico ao oficial.

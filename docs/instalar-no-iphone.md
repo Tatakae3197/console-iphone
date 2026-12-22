@@ -14,7 +14,7 @@ Usamos o AltStore Classic, que instala e renova o app pelo seu PC. O SideStore f
 
 ## O Console
 
-1. No iPhone, baixe o `Console.ipa` na [página de versões](https://github.com/Tatakae3197/console-iphone/releases/latest).
+1. No iPhone, baixe o `Console.ipa` na [página de versões](https://github.com/Tatakae3197/console-iphone/releases/latest), em Assets.
 2. Abra o AltStore, vá em **My Apps**, toque no **+** e escolha o arquivo.
 3. Abra o Console e permita o acesso à **Rede Local**.
 

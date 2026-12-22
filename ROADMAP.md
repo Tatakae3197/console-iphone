@@ -1,13 +1,13 @@
 # ROADMAP: Console
 
-App de iPhone para jogar os jogos do PC como num console: tocar no ícone e cair no Big Picture da Steam, sem configurar nada.
+Dois apps feitos um para o outro, para jogar os jogos do PC no iPhone como num console. O do PC deixa tudo no máximo com um clique; o do iPhone abre direto no Big Picture da Steam.
 
 Este arquivo é a fonte da verdade do projeto. Toda conversa nova começa lendo ele e termina atualizando ele.
 
 ## Situação atual
 
-- Versão: 0.1.0, código da Etapa 1
-- Próximo passo: o Henrique instalar e testar no iPhone
+- Versões: PC 0.1.0 e iPhone 0.1.1
+- Próximo passo: o Henrique testar os dois juntos, começando pelo PC
 
 ## Regras do projeto
 
@@ -36,7 +36,10 @@ Este arquivo é a fonte da verdade do projeto. Toda conversa nova começa lendo 
 | Base no iPhone | Moonbeam, commit `34ce6d5` | Já tem AV1, HDR, 120 quadros e abertura direta de um app do PC |
 | Base no PC | Vibepollo 2.18.9 | Última estável; cria a tela virtual e já traz o Big Picture |
 | Vídeo | AV1 10 bits, 150 Mbps, com queda para HEVC | O motor escolhe sozinho o que os dois lados aceitam |
-| Brilho do HDR | Vem da calibração HDR do Windows | O protocolo não leva o pico de brilho do iPhone para o PC |
+| Brilho do HDR | Pico de 1.600 nits informado pela tela virtual (`rtx_hdr_peak_brightness`) | O protocolo não leva o pico do iPhone; o app do PC grava |
+| App do PC | C# em .NET Framework 4.8, um arquivo só, na pasta `pc/` | Já vem no Windows 11; baixa o Vibepollo oficial e confere o SHA-256 |
+| Placa AMD | `amd_quality=quality`, `ultralowlatency`, pré-análise desligada | Melhor imagem sem somar atraso |
+| Moonlight comum | Também funciona com o PC preparado | O Henrique pode começar por ele |
 | Som | Opus estéreo na qualidade alta | O limite do protocolo |
 | Controle emulado | Xbox | O mais aceito pelos jogos da Steam |
 | Sair do app | A transmissão espera até 5 minutos; depois reconecta sozinha | O jogo continua aberto no PC |
@@ -44,6 +47,8 @@ Este arquivo é a fonte da verdade do projeto. Toda conversa nova começa lendo 
 
 ## Como o código está organizado
 
+- `pc/Host.cs`: instala, ajusta e consulta o Vibepollo. A lista de ajustes está em `Ajustes`.
+- `pc/Janela.xaml`: a única tela do app do PC.
 - `VoidLink/Console/ConsoleHome.swift`: ajustes travados e a lógica de achar o PC, parear, abrir e reconectar.
 - `VoidLink/Console/ConsoleViews.swift`: todas as telas em português.
 - `MainFrameViewController.m`, bloco Console: a ponte entre as telas novas e o motor.
@@ -51,7 +56,7 @@ Este arquivo é a fonte da verdade do projeto. Toda conversa nova começa lendo 
 - As telas originais, com VNC e RDP, continuam no código, mas ficam cobertas e sem acesso.
 - O projeto e o alvo do Xcode ainda se chamam `VoidLink`, como na base.
 
-**Lançar versão:** subir o número no arquivo `VERSAO` e enviar para `main`. O GitHub compila e publica o `Console.ipa`.
+**Lançar versão:** no iPhone, subir o arquivo `VERSAO`; no PC, a `Version` em `pc/ConsolePC.csproj`. Ao enviar para `main`, o GitHub compila e publica. O do PC é instalado e testado num Windows do GitHub antes; fotos e resultado ficam no ramo `pc-telas`.
 
 ## Etapas
 
@@ -73,11 +78,18 @@ Marcado significa escrito e compilado. Falta o Henrique confirmar:
 - [ ] Monitor do PC voltando ao normal ao encerrar
 - [ ] Sair do app e voltar
 
-### Etapa 2: App do PC (0.2.0)
+### Etapa 2: App do PC (PC 0.1.0)
 
-- [ ] Instalar e configurar o Vibepollo sozinho, em repositório privado próprio
-- [ ] Parear com o iPhone por QR code
-- [ ] Conferir se está tudo certo
+- [x] Instalar o Vibepollo e deixar tudo no máximo com um clique
+- [x] Parear pelo código de quatro números
+- [x] Mostrar se está tudo certo e, durante o jogo, resolução, quadros, codec, HDR e bitrate
+- [x] Botões para devolver o monitor, trocar de iPhone e remover
+
+Marcado significa testado num Windows do GitHub, sem placa AMD e sem iPhone. Falta o Henrique confirmar:
+
+- [ ] Instalação no PC dele
+- [ ] Pareamento com o iPhone
+- [ ] AV1, HDR e 120 quadros no quadro "Jogando agora"
 
 ### Etapa 3: Cara de console (0.3.0)
 
@@ -96,3 +108,4 @@ Marcado significa escrito e compilado. Falta o Henrique confirmar:
 | Data | Versão | O que mudou |
 |---|---|---|
 | 22/12/2026 | 0.1.0 | Primeira versão, sobre o Moonbeam |
+| 22/12/2026 | PC 0.1.0 e iPhone 0.1.1 | App do PC, e textos do iPhone apontando para ele |

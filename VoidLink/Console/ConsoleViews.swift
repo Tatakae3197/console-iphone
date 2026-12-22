@@ -129,7 +129,7 @@ private struct ConsoleHomeView: View {
                 ProgressView().tint(.white)
                 Text("Procurando o seu PC").font(.title2.bold())
                 Text(home.searchIsSlow
-                     ? "Nada ainda. Confira se o Vibepollo está aberto no PC, se os dois estão na mesma rede e se o app pode usar a Rede Local nos Ajustes do iPhone."
+                     ? "Nada ainda. Confira se o Console do PC mostra “Tudo pronto”, se os dois estão na mesma rede e se o app pode usar a Rede Local nos Ajustes do iPhone."
                      : "O PC precisa estar ligado e na mesma rede.")
                     .multilineTextAlignment(.center).foregroundColor(.white.opacity(0.7))
                 if home.searchIsSlow {
@@ -161,7 +161,7 @@ private struct ConsoleHomeView: View {
             VStack(spacing: 14) {
                 Text("Digite este código no PC").font(.title3.bold())
                 Text(pin).font(.system(size: 72, weight: .bold, design: .monospaced)).foregroundColor(Look.accent)
-                Text("No PC, abra o Vibepollo pelo ícone perto do relógio, entre em PIN e digite o código. É só desta vez.")
+                Text("No PC, abra o Console e digite este código. É só desta vez.")
                     .multilineTextAlignment(.center).foregroundColor(.white.opacity(0.7))
                 Button("Cancelar") { home.forgetPC() }.buttonStyle(MainButton(filled: false))
             }

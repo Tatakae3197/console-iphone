@@ -188,7 +188,7 @@ final class ConsoleHome: NSObject, ObservableObject {
         case "abrindo": phase = .connecting
         case "erro":
             phase = .failed(title: "Não achei o seu PC",
-                            message: "Confira se ele está ligado, com a sessão do Windows aberta e na mesma rede do iPhone. O Vibepollo também precisa estar rodando.")
+                            message: "Confira se ele está ligado, com a sessão do Windows aberta e na mesma rede do iPhone. No PC, o Console precisa mostrar “Tudo pronto”.")
         case "menu":
             phase = .idle
             DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
@@ -279,7 +279,7 @@ final class ConsoleHome: NSObject, ObservableObject {
                 }
             } else if elapsed > 15 {
                 fail("Não achei o seu PC",
-                     "Confira se ele está ligado, com a sessão do Windows aberta e na mesma rede do iPhone. O Vibepollo também precisa estar rodando.")
+                     "Confira se ele está ligado, com a sessão do Windows aberta e na mesma rede do iPhone. No PC, o Console precisa mostrar “Tudo pronto”.")
             }
         case .pairing, .idle, .failed:
             break
@@ -308,13 +308,13 @@ final class ConsoleHome: NSObject, ObservableObject {
         mainFrame.consoleRefreshApps(for: host) { [weak self] success in
             guard let self = self, self.attempt == token else { return }
             guard success else {
-                self.fail("O PC não respondeu", "Reinicie o Vibepollo no PC e tente de novo.")
+                self.fail("O PC não respondeu", "Reinicie o PC e tente de novo.")
                 return
             }
             self.forceAppRefresh = false
             guard let app = self.bigPicture(in: host) else {
-                self.fail("Falta o Big Picture no Vibepollo",
-                          "Na página do Vibepollo, em Applications, precisa existir o app “Steam Big Picture”.")
+                self.fail("Falta o Big Picture no PC",
+                          "No PC, abra o Console e clique em “Deixar no máximo”.")
                 return
             }
             self.launch(app, on: host, token: token)
@@ -333,7 +333,7 @@ final class ConsoleHome: NSObject, ObservableObject {
         mainFrame.queryDeeplinkHost(host) { [weak self] success, busy, runningID in
             guard let self = self, self.attempt == token, let mainFrame = self.mainFrame else { return }
             guard success else {
-                self.fail("O PC não respondeu", "Reinicie o Vibepollo no PC e tente de novo.")
+                self.fail("O PC não respondeu", "Reinicie o PC e tente de novo.")
                 return
             }
             let begin = {
@@ -397,7 +397,7 @@ final class ConsoleHome: NSObject, ObservableObject {
             phase = .connecting
             startTimer()
         } else {
-            fail("O pareamento não deu certo", "Confira se o código digitado no Vibepollo é o mesmo que aparece aqui.")
+            fail("O pareamento não deu certo", "Confira se o código digitado no PC é o mesmo que aparece aqui.")
         }
     }
 
@@ -414,7 +414,7 @@ final class ConsoleHome: NSObject, ObservableObject {
             if let id = id {
                 self.choose(id)
             } else {
-                self.fail("Nenhum PC nesse endereço", "Confira o número e se o Vibepollo está aberto no PC.")
+                self.fail("Nenhum PC nesse endereço", "Confira o número e se o Console do PC mostra “Tudo pronto”.")
             }
         }
     }
@@ -456,10 +456,10 @@ final class ConsoleHome: NSObject, ObservableObject {
     }
 
     func streamFailed(code: Int) {
-        let wide = "Tente de novo. Se continuar, reinicie o Vibepollo no PC."
+        let wide = "Tente de novo. Se continuar, reinicie o PC."
         switch Int32(code) {
         case ML_ERROR_NO_VIDEO_TRAFFIC:
-            streamFailed("A imagem não chegou", message: "O PC respondeu, mas o vídeo não veio. O firewall do Windows pode estar bloqueando o Vibepollo.")
+            streamFailed("A imagem não chegou", message: "O PC respondeu, mas o vídeo não veio. O firewall do Windows pode estar bloqueando a transmissão.")
         case ML_ERROR_NO_VIDEO_FRAME:
             streamFailed("A rede não aguentou", message: "Chegue mais perto do roteador ou escolha a resolução Leve nos ajustes.")
         case ML_ERROR_FRAME_CONVERSION:
