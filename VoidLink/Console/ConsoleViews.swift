@@ -14,6 +14,12 @@ enum ConsoleViews {
         ConsoleHostingController(rootView: AnyView(ConsoleHomeView(home: home).preferredColorScheme(.dark)))
     }
 
+#if DEBUG
+    static func makeSettings(_ home: ConsoleHome) -> UIViewController {
+        ConsoleHostingController(rootView: AnyView(ConsoleSettingsView(home: home)))
+    }
+#endif
+
     static func makeMenu(_ home: ConsoleHome, stream: StreamFrameViewController) -> UIViewController {
         let controller = ConsoleHostingController(rootView: AnyView(EmptyView()))
         let close: (@escaping () -> Void) -> Void = { [weak controller] action in

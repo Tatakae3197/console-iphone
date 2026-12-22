@@ -168,8 +168,41 @@ final class ConsoleHome: NSObject, ObservableObject {
                            name: UIApplication.didEnterBackgroundNotification, object: nil)
         center.addObserver(self, selector: #selector(becameActive),
                            name: UIApplication.didBecomeActiveNotification, object: nil)
+#if DEBUG
+        if let screen = defaults.string(forKey: "tela") {
+            showSample(screen, in: home)
+            return
+        }
+#endif
         start()
     }
+
+#if DEBUG
+    /// Só para as fotos do simulador: abre com "-tela nome".
+    private func showSample(_ screen: String, in home: UIViewController) {
+        switch screen {
+        case "escolher":
+            pcs = [ConsolePC(id: "a", name: "PC-DA-SALA"), ConsolePC(id: "b", name: "NOTEBOOK")]
+            phase = .choosing
+        case "codigo": phase = .pairing(pin: "4821")
+        case "abrindo": phase = .connecting
+        case "erro":
+            phase = .failed(title: "Não achei o seu PC",
+                            message: "Confira se ele está ligado, com a sessão do Windows aberta e na mesma rede do iPhone. O Vibepollo também precisa estar rodando.")
+        case "menu":
+            phase = .idle
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+                home.present(ConsoleViews.makeMenu(self, stream: StreamFrameViewController()), animated: false)
+            }
+        case "ajustes":
+            phase = .idle
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+                home.present(ConsoleViews.makeSettings(self), animated: false)
+            }
+        default: phase = .idle
+        }
+    }
+#endif
 
     private func setOverlayVisible(_ visible: Bool) {
         guard let overlay = overlay else { return }

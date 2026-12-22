@@ -70,6 +70,8 @@ jobs:
           path: saida/Console.ipa
 
   abrir-no-simulador:
+    permissions:
+      contents: write
     runs-on: macos-latest
     timeout-minutes: 60
     steps:
@@ -95,12 +97,21 @@ jobs:
           sleep 8;  xcrun simctl io "$id" screenshot telas/1-busca.png
           sleep 14; xcrun simctl io "$id" screenshot telas/2-busca-lenta.png
           xcrun simctl spawn "$id" launchctl list | grep io.github.tatakae3197.console
+          for t in escolher codigo abrindo erro pronto ajustes menu; do
+            xcrun simctl terminate "$id" io.github.tatakae3197.console || true
+            xcrun simctl launch "$id" io.github.tatakae3197.console -tela $t
+            sleep 6; xcrun simctl io "$id" screenshot "telas/3-$t.png"
+          done
+          for f in telas/*.png; do sips -Z 1000 -s format jpeg "$f" --out "${f%.png}.jpg" >/dev/null; rm "$f"; done
           ls ~/Library/Logs/DiagnosticReports 2>/dev/null | grep -i voidlink && exit 1 || true
-      - uses: actions/upload-artifact@v4
+      - name: Guardar as fotos no ramo telas
         if: always()
-        with:
-          name: telas
-          path: telas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd telas && git init -q -b telas && git add . 
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Fotos do simulador"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" telas
 
   publicar:
     needs: [compilar, abrir-no-simulador]
