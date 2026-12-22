@@ -1,6 +1,6 @@
 name: Compilar
 
-# Compila o app do iPhone sem assinatura. O SideStore assina na hora de instalar.
+# Compila o app do iPhone sem assinatura. O AltStore assina na hora de instalar.
 # Em main, publica o Console.ipa em Releases quando a versão do arquivo VERSAO
 # ainda não existe. O repositório é público, então o Mac do GitHub é de graça.
 
@@ -48,8 +48,7 @@ jobs:
             CURRENT_PROJECT_VERSION=${{ github.run_number }} \
             COMPILER_INDEX_STORE_ENABLE=NO \
             archive > "$RUNNER_TEMP/log.txt" 2>&1 || {
-              grep -E "error:|fatal|BUILD FAILED|ARCHIVE FAILED" "$RUNNER_TEMP/log.txt" | sort -u | head -60
-              tail -30 "$RUNNER_TEMP/log.txt"; exit 1; }
+              grep -E "^[^ ]*error:|: error:|FAILED" "$RUNNER_TEMP/log.txt" | sort -u | cut -c1-400 | head -60; exit 1; }
 
       - name: Montar o arquivo
         run: |
@@ -71,7 +70,7 @@ jobs:
           path: saida/Console.ipa
 
   abrir-no-simulador:
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -121,4 +120,4 @@ jobs:
           v="v$(cat VERSAO)"
           if gh release view "$v" >/dev/null 2>&1; then echo "$v já existe"; exit 0; fi
           gh release create "$v" Console.ipa --target "$GITHUB_SHA" --title "Console $v" \
-            --notes "Instale pelo SideStore. Passo a passo em docs/instalar-no-iphone.md."
+            --notes "Instale pelo AltStore. Passo a passo em docs/instalar-no-iphone.md."

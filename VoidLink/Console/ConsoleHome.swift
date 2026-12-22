@@ -462,6 +462,7 @@ final class ConsoleHome: NSObject, ObservableObject {
         }
     }
 
+    @objc(showMenuOver:)
     func showMenu(over stream: StreamFrameViewController) {
         guard stream.presentedViewController == nil else { return }
         stream.present(ConsoleViews.makeMenu(self, stream: stream), animated: true)
