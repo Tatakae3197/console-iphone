@@ -1,0 +1,34 @@
+name: Publicar uma compilação pronta
+
+# Publica o Console.ipa de uma compilação que já passou, sem gastar outro Mac.
+
+on:
+  workflow_dispatch:
+    inputs:
+      compilacao:
+        description: Número da execução do workflow Compilar
+        required: true
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN: ${{ inputs.compilacao }}
+        run: |
+          [ "$(gh run view "$RUN" --json conclusion --jq .conclusion)" = success ]
+          sha=$(gh run view "$RUN" --json headSha --jq .headSha)
+          gh run download "$RUN" -n Console
+          unzip -l Console.ipa | tail -1; unzip -p Console.ipa Payload/VoidLink.app/Info.plist > info.plist
+          v="v$(python3 -c "import plistlib;print(plistlib.load(open('info.plist','rb'))['CFBundleShortVersionString'])")"
+          unzip -l Console.ipa | grep -E 'VoidLink$|LICENSE|Assets.car|Localizable' | head
+          gh release create "$v" Console.ipa --target "$sha" --title "Console $v" \
+            --notes "Primeira versão. Instale pelo AltStore: veja docs/instalar-no-iphone.md. Antes, siga docs/preparar-o-pc.md."
+          sha256sum Console.ipa
