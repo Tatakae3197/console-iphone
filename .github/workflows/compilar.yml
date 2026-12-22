@@ -86,7 +86,7 @@ jobs:
           xcrun metal --version >/dev/null 2>&1 || xcodebuild -downloadComponent MetalToolchain
           xcodebuild -project VoidLink.xcodeproj -scheme VoidLink -configuration Debug -sdk iphonesimulator \
             -derivedDataPath "$RUNNER_TEMP/dd" ARCHS=arm64 ONLY_ACTIVE_ARCH=YES COMPILER_INDEX_STORE_ENABLE=NO \
-            CODE_SIGNING_ALLOWED=NO build > "$RUNNER_TEMP/log.txt" 2>&1 || {
+            CODE_SIGNING_ALLOWED=NO OTHER_SWIFT_FLAGS='$(inherited) -D FOTOS' build > "$RUNNER_TEMP/log.txt" 2>&1 || {
               grep -E "error:|BUILD FAILED" "$RUNNER_TEMP/log.txt" | sort -u | head -60; exit 1; }
           xcrun simctl list devices available | grep iPhone
           id=$(xcrun simctl list devices available | grep -E 'iPhone .*Pro Max' | tail -1 | grep -oE '[0-9A-F-]{36}')

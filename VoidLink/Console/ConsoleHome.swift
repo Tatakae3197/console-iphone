@@ -168,7 +168,7 @@ final class ConsoleHome: NSObject, ObservableObject {
                            name: UIApplication.didEnterBackgroundNotification, object: nil)
         center.addObserver(self, selector: #selector(becameActive),
                            name: UIApplication.didBecomeActiveNotification, object: nil)
-#if DEBUG
+#if FOTOS
         if let screen = defaults.string(forKey: "tela") {
             showSample(screen, in: home)
             return
@@ -177,7 +177,7 @@ final class ConsoleHome: NSObject, ObservableObject {
         start()
     }
 
-#if DEBUG
+#if FOTOS
     /// Só para as fotos do simulador: abre com "-tela nome".
     private func showSample(_ screen: String, in home: UIViewController) {
         switch screen {

@@ -8,6 +8,8 @@ Só é preciso uma vez.
 4. **Confira os aplicativos.** Precisa existir o "Steam Big Picture", que já vem de fábrica.
 5. **Pareie.** Abra o Console no iPhone, escolha o PC e digite o código de quatro números na parte de PIN da página do Vibepollo.
 
+6. **Calibre o HDR, se quiser o brilho certo.** Com a transmissão aberta, rode no PC o app "Windows HDR Calibration", da Microsoft Store, olhando para o iPhone. O pico do 18 Pro Max é 1.600 nits. Sem isso o HDR funciona, mas os claros podem ficar estourados ou apagados.
+
 Não mexa em mais nada. De fábrica, ele já cria uma tela virtual do tamanho pedido pelo iPhone, desliga o monitor durante o jogo e usa o codificador da placa AMD.
 
 Deixe a Steam instalada, a sessão do Windows aberta e o PC no cabo de rede.

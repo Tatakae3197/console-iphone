@@ -11,10 +11,10 @@ import UIKit
 
 enum ConsoleViews {
     static func makeHome(_ home: ConsoleHome) -> UIViewController {
-        ConsoleHostingController(rootView: AnyView(ConsoleHomeView(home: home).preferredColorScheme(.dark)))
+        ConsoleHostingController(rootView: AnyView(ConsoleHomeView(home: home).modifier(DarkLook())))
     }
 
-#if DEBUG
+#if FOTOS
     static func makeSettings(_ home: ConsoleHome) -> UIViewController {
         ConsoleHostingController(rootView: AnyView(ConsoleSettingsView(home: home)))
     }
@@ -29,7 +29,7 @@ enum ConsoleViews {
         controller.rootView = AnyView(
             ConsoleMenuView(home: home, stream: stream, close: close,
                             initialResolution: home.resolution, initialFPS: home.fps)
-                .preferredColorScheme(.dark))
+                .modifier(DarkLook()))
         controller.view.backgroundColor = .clear
         controller.modalPresentationStyle = .overCurrentContext
         controller.modalTransitionStyle = .crossDissolve
@@ -38,6 +38,12 @@ enum ConsoleViews {
 }
 
 private final class ConsoleHostingController: UIHostingController<AnyView> {
+    // O tema claro da base não pode escurecer os textos daqui.
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        overrideUserInterfaceStyle = .dark
+    }
+
     override var prefersHomeIndicatorAutoHidden: Bool { true }
     override var supportedInterfaceOrientations: UIInterfaceOrientationMask { .landscape }
 }
@@ -47,6 +53,12 @@ private enum Look {
     static let panel = Color.white.opacity(0.08)
     static let background = LinearGradient(colors: [Color(red: 0.05, green: 0.07, blue: 0.13), .black],
                                            startPoint: .top, endPoint: .bottom)
+}
+
+private struct DarkLook: ViewModifier {
+    func body(content: Content) -> some View {
+        content.foregroundColor(.white).environment(\.colorScheme, .dark).preferredColorScheme(.dark)
+    }
 }
 
 private struct MainButton: ButtonStyle {
@@ -74,6 +86,7 @@ private struct ConsoleHomeView: View {
         ZStack {
             Look.background.ignoresSafeArea()
             content
+                .foregroundColor(.white)
                 .frame(maxWidth: 560)
                 .padding(24)
             if showsGear {
@@ -217,7 +230,7 @@ private struct ConsoleSettingsView: View {
             }
             .padding(24)
         }
-        .preferredColorScheme(.dark)
+        .modifier(DarkLook())
     }
 }
 
@@ -240,7 +253,7 @@ private struct ConsoleAddressView: View {
             Spacer()
         }
         .padding(24)
-        .preferredColorScheme(.dark)
+        .modifier(DarkLook())
     }
 
     private func connect() {

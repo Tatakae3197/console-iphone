@@ -36,6 +36,7 @@ Este arquivo é a fonte da verdade do projeto. Toda conversa nova começa lendo 
 | Base no iPhone | Moonbeam, commit `34ce6d5` | Já tem AV1, HDR, 120 quadros e abertura direta de um app do PC |
 | Base no PC | Vibepollo 2.18.9 | Última estável; cria a tela virtual e já traz o Big Picture |
 | Vídeo | AV1 10 bits, 150 Mbps, com queda para HEVC | O motor escolhe sozinho o que os dois lados aceitam |
+| Brilho do HDR | Vem da calibração HDR do Windows | O protocolo não leva o pico de brilho do iPhone para o PC |
 | Som | Opus estéreo na qualidade alta | O limite do protocolo |
 | Controle emulado | Xbox | O mais aceito pelos jogos da Steam |
 | Sair do app | A transmissão espera até 5 minutos; depois reconecta sozinha | O jogo continua aberto no PC |
